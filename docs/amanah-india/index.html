@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Amanah India v1.7 — Internal project summary (not published).">
+<meta name="description" content="Amanah India v0.15 · Internal project summary (not published).">
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#e5e9e6">
 <title>Amanah India — Project Summary (Internal)</title>
@@ -789,14 +789,14 @@
 
 <header class="hero">
   <div class="hero-inner">
-    <div class="hero-badge"><span class="dot"></span>v1.7 — Live &amp; operational</div>
+    <div class="hero-badge"><span class="dot"></span>v0.15 · Live &amp; operational</div>
     <h1>Amanah India</h1>
-    <p class="hero-sub">Internal project summary for a production-ready serverless marketplace for Indian Muslim brands — Islamic books, ethnic wear, attar, and Umrah services.</p>
+    <p class="hero-sub">Internal project summary for Amanah, the online store for Islamic books and merchandise promoted by Manshurat Publishers.</p>
     <div class="hero-meta">
       <span><strong>Live:</strong> <a href="https://shopamanah.in" target="_blank" rel="noopener">shopamanah.in</a></span>
       <span><strong>Repo:</strong> <a href="https://github.com/iqbalmuddassir/al-amanah-store-india" target="_blank" rel="noopener">iqbalmuddassir/al-amanah-store-india</a></span>
       <span><strong>Created:</strong> June 2026</span>
-      <span><strong>Updated:</strong> July 1, 2026</span>
+      <span><strong>Updated:</strong> November 22, 2026</span>
     </div>
   </div>
 </header>
@@ -810,12 +810,12 @@
       <button class="download-btn" type="button" id="expandAllBtn">Expand all releases</button>
     </div>
     <div class="metrics" role="list">
-      <div class="metric-card" role="listitem"><div class="metric-value">1,161+</div><div class="metric-label">Unit Tests</div></div>
-      <div class="metric-card" role="listitem"><div class="metric-value">150+</div><div class="metric-label">Products</div></div>
-      <div class="metric-card" role="listitem"><div class="metric-value">7</div><div class="metric-label">Releases</div></div>
-      <div class="metric-card" role="listitem"><div class="metric-value">4</div><div class="metric-label">Sellers</div></div>
-      <div class="metric-card" role="listitem"><div class="metric-value">3</div><div class="metric-label">Admin Roles</div></div>
-      <div class="metric-card" role="listitem"><div class="metric-value">99.9%</div><div class="metric-label">Uptime SLA</div></div>
+      <div class="metric-card" role="listitem"><div class="metric-value">4,208</div><div class="metric-label">Unit Tests</div></div>
+      <div class="metric-card" role="listitem"><div class="metric-value">435</div><div class="metric-label">Products</div></div>
+      <div class="metric-card" role="listitem"><div class="metric-value">15</div><div class="metric-label">Releases</div></div>
+      <div class="metric-card" role="listitem"><div class="metric-value">1</div><div class="metric-label">Seller</div></div>
+      <div class="metric-card" role="listitem"><div class="metric-value">27</div><div class="metric-label">Cloud Functions</div></div>
+      <div class="metric-card" role="listitem"><div class="metric-value">505</div><div class="metric-label">Commits</div></div>
     </div>
   </div>
 </div>
@@ -837,27 +837,27 @@
   <section id="panel-overview" class="tab-panel active" role="tabpanel">
     <h2 class="section-title">Executive Summary</h2>
     <div class="card">
-      <p><strong>Amanah India</strong> is a fully-built, production-ready serverless e-commerce marketplace for Indian Muslim brands. The platform serves a multi-seller Islamic bookstore, ethnic wear, attar, and Umrah services — all promoted by Manshurat Publishers.</p>
-      <p>The storefront is <strong>100% static</strong> (no backend server required), hosted on Firebase Hosting with GitHub Actions CI/CD. Orders are managed through a role-based admin portal. All core functionality works entirely client-side via localStorage + Firebase (best-effort).</p>
-      <p><strong>Current Status:</strong> v1.7 — Live and operational with 1,161+ unit tests, complete admin/seller portals, dispatch tracking, business settings runtime configuration, and storefront polish.</p>
+      <p><strong>Amanah India</strong> is the online store at shopamanah.in for Islamic books and merchandise, run by Amanah E Cart Pvt. Ltd. and promoted by Manshurat Publishers. Amanah is the only seller today; the multi-seller portal is built, and other sellers will be verified before they are onboarded.</p>
+      <p>Pages are plain HTML and JavaScript on Firebase Hosting, served from the CDN. Firestore is the source of truth, and 27 Cloud Functions handle Razorpay payments, Telegram alerts, server-rendered product, reading-list and guide pages, reviews and the Google Merchant feed.</p>
+      <p><strong>Current status:</strong> v0.15, released November 19, 2026. Live with Razorpay and UPI checkout, store pickup, delivery dates by PIN code, customer reviews, reading lists, series pages and SEO product pages. 4,208 unit tests gate every deploy.</p>
     </div>
 
     <div class="card-grid">
       <div class="info-card">
         <h3>Customer storefront</h3>
-        <p>Catalog, checkout, UPI payments, order tracking, profile management, and guest checkout — all client-side.</p>
+        <p>Catalog with forgiving search, product pages at /product/{slug}, wishlist, Razorpay or UPI checkout, pre-orders, store pickup and order tracking.</p>
       </div>
       <div class="info-card">
         <h3>Admin portal</h3>
-        <p>Role-gated dashboard for orders, products, sellers, customers, reports, and runtime settings.</p>
+        <p>Role-gated orders, products, customers, reviews, reading lists, guides, reports and live business settings.</p>
       </div>
       <div class="info-card">
         <h3>Seller central</h3>
-        <p>Self-service dashboard with CSV upload, per-seller fulfilment, and dispatch tracking.</p>
+        <p>Built and gated: product upload, per-seller fulfilment and dispatch. Used by Amanah today.</p>
       </div>
       <div class="info-card">
         <h3>Security &amp; quality</h3>
-        <p>CSP headers, Firestore rules, 1,161 unit tests gating every deploy, audit logging.</p>
+        <p>CSP and Firestore rules pinned by tests, audit logging, a coverage floor and a PR quality gate on a self-hosted runner.</p>
       </div>
     </div>
 
@@ -877,18 +877,21 @@
       </div>
       <p style="margin-top:12px"><strong>Admin/Seller view:</strong></p>
       <div class="pipeline" aria-label="Admin order pipeline">
-        <div class="pipeline-step"><span class="pipeline-dot">1</span><span class="pipeline-label">pending_verification</span></div>
+        <div class="pipeline-step"><span class="pipeline-dot">1</span><span class="pipeline-label">pending_payment</span></div>
         <span class="pipeline-arrow">→</span>
-        <div class="pipeline-step"><span class="pipeline-dot">2</span><span class="pipeline-label">confirmed</span></div>
+        <div class="pipeline-step"><span class="pipeline-dot">2</span><span class="pipeline-label">pending_verification</span></div>
         <span class="pipeline-arrow">→</span>
-        <div class="pipeline-step"><span class="pipeline-dot">3</span><span class="pipeline-label">shipped</span></div>
+        <div class="pipeline-step"><span class="pipeline-dot">3</span><span class="pipeline-label">confirmed</span></div>
         <span class="pipeline-arrow">→</span>
-        <div class="pipeline-step"><span class="pipeline-dot">4</span><span class="pipeline-label">in_transit</span></div>
+        <div class="pipeline-step"><span class="pipeline-dot">4</span><span class="pipeline-label">shipped</span></div>
         <span class="pipeline-arrow">→</span>
-        <div class="pipeline-step"><span class="pipeline-dot">5</span><span class="pipeline-label">out_for_delivery</span></div>
+        <div class="pipeline-step"><span class="pipeline-dot">5</span><span class="pipeline-label">in_transit</span></div>
         <span class="pipeline-arrow">→</span>
-        <div class="pipeline-step"><span class="pipeline-dot">6</span><span class="pipeline-label">delivered</span></div>
+        <div class="pipeline-step"><span class="pipeline-dot">6</span><span class="pipeline-label">out_for_delivery</span></div>
+        <span class="pipeline-arrow">→</span>
+        <div class="pipeline-step"><span class="pipeline-dot">7</span><span class="pipeline-label">delivered</span></div>
       </div>
+      <p style="margin-top:12px;color:var(--muted)">Customers see five stages, or Pre-ordered for a book that hasn't launched. Razorpay orders skip verification and arrive confirmed.</p>
     </div>
 
     <h2 class="section-title">Documentation Files</h2>
@@ -899,9 +902,8 @@
           <tr><td><code>README.md</code></td><td>Development setup, deployment, custom-domain auth checklist</td></tr>
           <tr><td><code>CLAUDE.md</code></td><td>Full codebase inventory, architecture, key files, Firestore schema</td></tr>
           <tr><td><code>AGENTS.md</code></td><td>AI assistant guide, conventions, code patterns, CI/CD</td></tr>
-          <tr><td><code>docs/PRD.md</code></td><td>Product Requirements Document (v1.0 comprehensive spec)</td></tr>
-          <tr><td><code>docs/amanah-work-summary.md</code></td><td>Downloadable work summary (Markdown)</td></tr>
-          <tr><td><code>docs/project-summary.html</code></td><td>Interactive HTML summary with tabs (this page)</td></tr>
+          <tr><td><code>docs/features/*.md</code></td><td>One doc per feature: payments, pricing, prelaunch, product pages, reviews, search, deployment and more</td></tr>
+          <tr><td>GitHub releases</td><td>Release notes for v0.1 to v0.15, the release record</td></tr>
         </tbody>
       </table>
     </div>
@@ -910,135 +912,247 @@
   <!-- TIMELINE -->
   <section id="panel-timeline" class="tab-panel" role="tabpanel">
     <h2 class="section-title">Release Timeline</h2>
-    <p style="margin-bottom:20px;color:var(--muted)">Click any release to expand details. Seven releases from June 15 – July 1, 2026.</p>
+    <p style="margin-bottom:20px;color:var(--muted)">Click any release to expand details. Fifteen releases from June 15 to November 19, 2026, numbered as on GitHub.</p>
 
     <div class="timeline" id="timeline">
-      <article class="timeline-item" data-version="1.7">
+      <article class="timeline-item" data-version="next">
         <button class="timeline-header" aria-expanded="false">
-          <span class="timeline-version">v1.7 — Dispatch Tracking &amp; Storefront Polish</span>
+          <span class="timeline-version">Next release · Publisher discounts</span>
+          <span class="timeline-date">Merged Nov 22, 2026</span>
+          <span class="timeline-chevron">▼</span>
+        </button>
+        <div class="timeline-body">
+          <ul>
+            <li><strong>Publisher discounts:</strong> A percentage off per publisher, set in Admin, on top of sale prices</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="timeline-item" data-version="0.15">
+        <button class="timeline-header" aria-expanded="false">
+          <span class="timeline-version">v0.15 · Store pickup, delivery dates &amp; forgiving search</span>
+          <span class="timeline-date">November 19, 2026</span>
+          <span class="timeline-chevron">▼</span>
+        </button>
+        <div class="timeline-body">
+          <ul>
+            <li><strong>Store pickup:</strong> Free pickup from the store as a delivery option</li>
+            <li><strong>Delivery dates:</strong> Check an estimated delivery date for a PIN code before buying</li>
+            <li><strong>Search:</strong> Finds books when the title is spelled differently, with "Did you mean"</li>
+            <li><strong>Speed:</strong> Product cover shows in about 1.4 s on a mobile test, down from 3.7 s</li>
+            <li><strong>Accounts:</strong> Guest orders link to the account with the same verified email</li>
+            <li><strong>Admin:</strong> Offline reviews, browse-page FAQs, stock reports with publishers, editable grievance officer</li>
+            <li><strong>Series pages:</strong> Each book series gets a page in reading order</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="timeline-item" data-version="0.14">
+        <button class="timeline-header" aria-expanded="false">
+          <span class="timeline-version">v0.14 · Faster product pages &amp; security fixes</span>
+          <span class="timeline-date">November 9, 2026</span>
+          <span class="timeline-chevron">▼</span>
+        </button>
+        <div class="timeline-body">
+          <ul>
+            <li><strong>Photos from the CDN:</strong> Product photos served from /img on the shop domain, about 60 ms when cached</li>
+            <li><strong>Pages from the CDN:</strong> Static pages cached at the edge and cleared on every deploy</li>
+            <li><strong>Security:</strong> Tighter content security policy, image safety checks, a way to take a photo down</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="timeline-item" data-version="0.13">
+        <button class="timeline-header" aria-expanded="false">
+          <span class="timeline-version">v0.13 · Reviews, reading lists, guides &amp; admin orders</span>
+          <span class="timeline-date">November 9, 2026</span>
+          <span class="timeline-chevron">▼</span>
+        </button>
+        <div class="timeline-body">
+          <ul>
+            <li><strong>Customer reviews:</strong> Customers who received an order review it from a WhatsApp link, My account or the product page; staff approve each one</li>
+            <li><strong>Star ratings:</strong> On product pages, cards and search results</li>
+            <li><strong>Reading lists &amp; guides:</strong> Shoppable lists and guides, written in Admin</li>
+            <li><strong>Admin orders:</strong> New order drawer, customer messages, tracking edits and a payments section</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="timeline-item" data-version="0.12">
+        <button class="timeline-header" aria-expanded="false">
+          <span class="timeline-version">v0.12 · SEO, product URLs &amp; Google Shopping</span>
+          <span class="timeline-date">October 17, 2026</span>
+          <span class="timeline-chevron">▼</span>
+        </button>
+        <div class="timeline-body">
+          <ul>
+            <li><strong>Product URLs:</strong> One server-rendered page per product at /product/{slug}, old links redirect</li>
+            <li><strong>Per-product SEO:</strong> Unique titles and descriptions, Book and Product structured data</li>
+            <li><strong>Browse pages:</strong> Pre-rendered language, category, author and publisher pages</li>
+            <li><strong>Merchant feed:</strong> /feeds/google.xml for Google Shopping free listings</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="timeline-item" data-version="0.11">
+        <button class="timeline-header" aria-expanded="false">
+          <span class="timeline-version">v0.11 · Razorpay, pre-orders, discounts &amp; wishlist</span>
+          <span class="timeline-date">October 10, 2026</span>
+          <span class="timeline-chevron">▼</span>
+        </button>
+        <div class="timeline-body">
+          <ul>
+            <li><strong>Razorpay checkout:</strong> Online payments confirm orders automatically; manual UPI stays as the fallback</li>
+            <li><strong>Pre-orders:</strong> Books can be ordered before launch</li>
+            <li><strong>Pricing:</strong> Cart-wide discount modes, marketplace fee, free delivery threshold, live business settings</li>
+            <li><strong>Storefront:</strong> Wishlist and list view, Buy Now, featured shelf</li>
+            <li><strong>Telegram alerts:</strong> Sent by Cloud Functions instead of the browser</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="timeline-item" data-version="0.10">
+        <button class="timeline-header" aria-expanded="false">
+          <span class="timeline-version">v0.10 · Analytics, catalog UX &amp; legal policies</span>
+          <span class="timeline-date">August 4, 2026</span>
+          <span class="timeline-chevron">▼</span>
+        </button>
+        <div class="timeline-body">
+          <ul>
+            <li><strong>Policies:</strong> Terms, privacy, shipping and returns, and grievance pages</li>
+            <li><strong>Catalog:</strong> Dynamic filters, alternate names, unified CSV bulk upload</li>
+            <li><strong>Analytics:</strong> Firebase Analytics (GA4)</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="timeline-item" data-version="0.9">
+        <button class="timeline-header" aria-expanded="false">
+          <span class="timeline-version">v0.9 · Product galleries &amp; clean launch</span>
+          <span class="timeline-date">August 2, 2026</span>
+          <span class="timeline-chevron">▼</span>
+        </button>
+        <div class="timeline-body">
+          <ul>
+            <li><strong>Images:</strong> Image pipeline and multi-shot product galleries</li>
+            <li><strong>Catalog:</strong> Canonical product schema, publisher kept separate from seller</li>
+            <li><strong>Quality:</strong> PR quality gate, coverage gate, self-hosted runner</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="timeline-item" data-version="0.8">
+        <button class="timeline-header" aria-expanded="false">
+          <span class="timeline-version">v0.8 · Dispatch tracking &amp; storefront polish</span>
           <span class="timeline-date">July 1, 2026</span>
           <span class="timeline-chevron">▼</span>
         </button>
         <div class="timeline-body">
           <ul>
-            <li><strong>Dispatch tracking MVP:</strong> Admin/seller mark orders shipped with delivery partner, tracking number, dispatch date</li>
-            <li><strong>Delivery partners settings:</strong> Super-admin manages partner list (Firestore-driven, never hardcoded)</li>
-            <li><strong>Storefront UI:</strong> Coffee palette color update, alignment polish, favicon, checkout layout, marquee gating</li>
-            <li><strong>Seller &amp; Admin fixes:</strong> Unified Add/Edit product UI, permission-denied errors resolved</li>
-            <li><strong>Single-order refresh:</strong> Order detail sheet re-fetches tracking data on open</li>
-            <li><strong>CI/CD polish:</strong> Split workflows (PR-preview vs main-deploy), Firebase deploy auth restored</li>
+            <li><strong>Dispatch tracking:</strong> Mark orders shipped with partner, tracking number and date</li>
+            <li><strong>Delivery partners:</strong> Managed by super admins in Firestore</li>
+            <li><strong>CI/CD:</strong> Separate PR-preview and main-deploy workflows</li>
           </ul>
         </div>
       </article>
 
-      <article class="timeline-item" data-version="1.6">
+      <article class="timeline-item" data-version="0.7">
         <button class="timeline-header" aria-expanded="false">
-          <span class="timeline-version">v1.6 — Storefront Revamp &amp; Custom-Domain Auth</span>
+          <span class="timeline-version">v0.7 · Storefront revamp &amp; custom-domain auth</span>
           <span class="timeline-date">June 24, 2026</span>
           <span class="timeline-chevron">▼</span>
         </button>
         <div class="timeline-body">
           <ul>
-            <li><strong>Storefront redesign:</strong> New navigation, homepage revamp, filterable shop catalog, light-first theme</li>
-            <li><strong>Auth fixes:</strong> Google sign-in restored on custom domain via authDomain + CSP frame-src fixes</li>
-            <li><strong>Super-admin CMS:</strong> About/Contact pages togglable without redeploy</li>
-            <li><strong>Seller portal stabilization:</strong> Gate no longer hides live dashboard when enabled</li>
+            <li><strong>Storefront:</strong> New navigation, homepage and filterable catalog</li>
+            <li><strong>Auth:</strong> Google sign-in fixed on the custom domain</li>
           </ul>
         </div>
       </article>
 
-      <article class="timeline-item" data-version="1.5">
+      <article class="timeline-item" data-version="0.6">
         <button class="timeline-header" aria-expanded="false">
-          <span class="timeline-version">v1.5 — Unit Test Suite &amp; Agent Docs</span>
+          <span class="timeline-version">v0.6 · Unit test suite &amp; agent docs</span>
           <span class="timeline-date">June 22, 2026</span>
           <span class="timeline-chevron">▼</span>
         </button>
         <div class="timeline-body">
           <ul>
-            <li><strong>Comprehensive testing:</strong> 1,161 tests across 20+ modules (Jest)</li>
-            <li><strong>Tests in CI:</strong> Jest runs on every pull request and gates all deploys</li>
-            <li><strong>Documentation:</strong> CLAUDE.md refreshed; AGENTS.md guide for AI assistants</li>
+            <li><strong>Testing:</strong> 1,161 Jest tests gating every deploy</li>
+            <li><strong>Docs:</strong> CLAUDE.md and AGENTS.md</li>
           </ul>
         </div>
       </article>
 
-      <article class="timeline-item" data-version="1.4">
+      <article class="timeline-item" data-version="0.5">
         <button class="timeline-header" aria-expanded="false">
-          <span class="timeline-version">v1.4 — Multi-App Refactor &amp; Business Settings</span>
+          <span class="timeline-version">v0.5 · Multi-app refactor &amp; business settings</span>
           <span class="timeline-date">June 21, 2026</span>
           <span class="timeline-chevron">▼</span>
         </button>
         <div class="timeline-body">
           <ul>
-            <li><strong>Per-app auth isolation:</strong> Separate Firebase instances for admin, seller, storefront</li>
-            <li><strong>Business settings panel:</strong> Runtime-editable config via Firestore — no deploy required</li>
-            <li><strong>Admin improvements:</strong> View/edit mode toggle, cancelled-order filters, site launch gate</li>
-            <li><strong>Storefront polish:</strong> Cart qty stepper restored, New/Sale tags, checkout parity</li>
+            <li><strong>Auth isolation:</strong> Separate Firebase instances for admin, seller and storefront</li>
+            <li><strong>Business settings:</strong> Runtime config in Firestore, no deploy needed</li>
           </ul>
         </div>
       </article>
 
-      <article class="timeline-item" data-version="1.3">
+      <article class="timeline-item" data-version="0.4">
         <button class="timeline-header" aria-expanded="false">
-          <span class="timeline-version">v1.3 — Clean Architecture Refactor</span>
+          <span class="timeline-version">v0.4 · Clean architecture refactor</span>
           <span class="timeline-date">June 19, 2026</span>
           <span class="timeline-chevron">▼</span>
         </button>
         <div class="timeline-body">
           <ul>
-            <li><strong>SOLID redesign:</strong> Layered architecture (domain → infrastructure → components → apps → pages)</li>
-            <li><strong>URL renames:</strong> shop → catalog, product → product-detail, sell → become-a-seller</li>
-            <li><strong>Bug fixes:</strong> WhatsApp FAB restoration, seller login unblock</li>
+            <li><strong>Layers:</strong> domain, infrastructure, components, apps, pages</li>
           </ul>
         </div>
       </article>
 
-      <article class="timeline-item" data-version="1.2">
+      <article class="timeline-item" data-version="0.3">
         <button class="timeline-header" aria-expanded="false">
-          <span class="timeline-version">v1.2 — Seller Fulfillment &amp; Asset Protection</span>
+          <span class="timeline-version">v0.3 · Seller fulfilment &amp; asset protection</span>
           <span class="timeline-date">June 19, 2026</span>
           <span class="timeline-chevron">▼</span>
         </button>
         <div class="timeline-body">
           <ul>
             <li><strong>Seller orders:</strong> Per-seller order breakdown and fulfilment stages</li>
-            <li><strong>Asset security:</strong> CSS/canvas watermarks on book covers, interaction blockers</li>
-            <li><strong>Developer experience:</strong> bump-versions.mjs cache-busting, pre-commit auto-versioning</li>
+            <li><strong>Assets:</strong> Watermarks on book covers</li>
           </ul>
         </div>
       </article>
 
-      <article class="timeline-item" data-version="1.1">
+      <article class="timeline-item" data-version="0.2">
         <button class="timeline-header" aria-expanded="false">
-          <span class="timeline-version">v1.1 — Admin &amp; Seller Portals</span>
+          <span class="timeline-version">v0.2 · Admin &amp; seller portals</span>
           <span class="timeline-date">June 18, 2026</span>
           <span class="timeline-chevron">▼</span>
         </button>
         <div class="timeline-body">
           <ul>
-            <li><strong>Admin portal MVP:</strong> Dashboard, orders, products, sellers, customers, admins, reports</li>
-            <li><strong>Access control:</strong> Google Sign-In gated by Firestore admins/{uid} roles</li>
-            <li><strong>Seller portal:</strong> Registration with admin approval, CSV upload, live order management</li>
-            <li><strong>Notifications:</strong> Telegram bot alerts, order receipts, CSV export</li>
+            <li><strong>Admin portal:</strong> Dashboard, orders, products, sellers, customers, admins, reports</li>
+            <li><strong>Seller portal:</strong> Registration with admin approval, CSV upload, order management</li>
           </ul>
         </div>
       </article>
 
-      <article class="timeline-item latest" data-version="1.0">
+      <article class="timeline-item latest" data-version="0.1">
         <button class="timeline-header" aria-expanded="false">
-          <span class="timeline-version">v1.0 — Customer Portal</span>
+          <span class="timeline-version">v0.1 · Customer portal</span>
           <span class="timeline-date">June 15, 2026</span>
           <span class="timeline-chevron">▼</span>
         </button>
         <div class="timeline-body">
           <ul>
-            <li><strong>Customer features:</strong> Profile page, order history, 5-stage status tracking, cross-device sync</li>
-            <li><strong>Theme:</strong> Minimalist Islamic literature design (luxe black &amp; gold, dark/light mode)</li>
-            <li><strong>Payments:</strong> UPI push payment (mobile deep links, desktop QR code)</li>
-            <li><strong>Security:</strong> Content Security Policy, asset watermarks, interaction blockers</li>
+            <li><strong>Customer features:</strong> Profile, order history, status tracking</li>
+            <li><strong>Payments:</strong> UPI with mobile deep links and a desktop QR code</li>
           </ul>
         </div>
       </article>
+
     </div>
   </section>
 
@@ -1060,19 +1174,22 @@
         <table class="feature-table">
           <thead><tr><th>Feature</th><th>Status</th><th>Details</th></tr></thead>
           <tbody>
-            <tr><td>Homepage</td><td><span class="status-complete">✅ Complete</span></td><td>Hero banner, editor picks, newly launched preview, social reels carousel</td></tr>
-            <tr><td>Catalog (/catalog)</td><td><span class="status-complete">✅ Complete</span></td><td>150+ products, multi-parameter filters, search</td></tr>
-            <tr><td>Product Detail</td><td><span class="status-complete">✅ Complete</span></td><td>Full specs, add-to-cart, qty controls, related products</td></tr>
-            <tr><td>Shopping Cart</td><td><span class="status-complete">✅ Complete</span></td><td>localStorage primary, Firestore optional sync, pricing breakdown</td></tr>
-            <tr><td>Checkout</td><td><span class="status-complete">✅ Complete</span></td><td>4-step flow, guest checkout supported</td></tr>
-            <tr><td>UPI Payment</td><td><span class="status-complete">✅ Complete</span></td><td>Mobile deep links; Desktop QR code, UPI ID copy</td></tr>
-            <tr><td>Order History</td><td><span class="status-complete">✅ Complete</span></td><td>5-stage status tracker, cross-device sync</td></tr>
-            <tr><td>Payment Proof</td><td><span class="status-complete">✅ Complete</span></td><td>One-time UPI transaction ID submission</td></tr>
-            <tr><td>Order Cancellation</td><td><span class="status-complete">✅ Complete</span></td><td>Customers can cancel pre-shipment</td></tr>
-            <tr><td>Authentication</td><td><span class="status-complete">✅ Complete</span></td><td>Google Sign-In + Phone OTP, optional</td></tr>
-            <tr><td>About &amp; Contact</td><td><span class="status-complete">✅ Complete</span></td><td>CMS-editable visibility toggle without deploy</td></tr>
-            <tr><td>Theme &amp; UI</td><td><span class="status-complete">✅ Complete</span></td><td>Coffee palette, Amiri/Cormorant Garamond fonts, mobile-first</td></tr>
-            <tr><td>SEO</td><td><span class="status-complete">✅ Complete</span></td><td>robots.txt, sitemap.xml, OpenGraph tags, branded 404</td></tr>
+            <tr><td>Homepage</td><td><span class="status-complete">✅ Complete</span></td><td>New launches, featured shelf, reading lists, recent reviews, browse shelves</td></tr>
+            <tr><td>Catalog (/catalog)</td><td><span class="status-complete">✅ Complete</span></td><td>435 products, dynamic filters, list and grid views, search that forgives spelling</td></tr>
+            <tr><td>Product pages</td><td><span class="status-complete">✅ Complete</span></td><td>Server-rendered at /product/{slug}, photo galleries, star ratings, related books, series</td></tr>
+            <tr><td>Browse pages</td><td><span class="status-complete">✅ Complete</span></td><td>Language, category, author, publisher and series pages, pre-rendered</td></tr>
+            <tr><td>Reading lists &amp; guides</td><td><span class="status-complete">✅ Complete</span></td><td>Shoppable /lists and /guides written in Admin</td></tr>
+            <tr><td>Wishlist</td><td><span class="status-complete">✅ Complete</span></td><td>Save books for later, synced for signed-in customers</td></tr>
+            <tr><td>Cart &amp; checkout</td><td><span class="status-complete">✅ Complete</span></td><td>Cart drawer, Buy Now, guest checkout, delivery fee with free threshold</td></tr>
+            <tr><td>Payments</td><td><span class="status-complete">✅ Complete</span></td><td>Razorpay online checkout; manual UPI with QR code as fallback</td></tr>
+            <tr><td>Pre-orders</td><td><span class="status-complete">✅ Complete</span></td><td>Order before launch; shown as Pre-ordered until it ships</td></tr>
+            <tr><td>Store pickup</td><td><span class="status-complete">✅ Complete</span></td><td>Free pickup from the store as a delivery option</td></tr>
+            <tr><td>Delivery dates</td><td><span class="status-complete">✅ Complete</span></td><td>Estimated date by PIN code before buying</td></tr>
+            <tr><td>Orders</td><td><span class="status-complete">✅ Complete</span></td><td>Five-stage tracker, receipts, cancellation before shipping</td></tr>
+            <tr><td>Reviews</td><td><span class="status-complete">✅ Complete</span></td><td>Review from a WhatsApp link, My account or the product page</td></tr>
+            <tr><td>Authentication</td><td><span class="status-complete">✅ Complete</span></td><td>Google Sign-In and phone OTP, optional; guest orders join the account by verified email</td></tr>
+            <tr><td>SEO</td><td><span class="status-complete">✅ Complete</span></td><td>Per-product titles and structured data, sitemaps, Google Merchant feed, llms.txt</td></tr>
+            <tr><td>Policies</td><td><span class="status-complete">✅ Complete</span></td><td>Terms, privacy, shipping and returns, grievance</td></tr>
           </tbody>
         </table>
       </div>
@@ -1083,15 +1200,17 @@
         <table class="feature-table">
           <thead><tr><th>Feature</th><th>Status</th><th>Role Access</th><th>Details</th></tr></thead>
           <tbody>
-            <tr><td>Dashboard</td><td><span class="status-complete">✅</span></td><td><span class="tag tag-role">super_admin</span> <span class="tag tag-role">ops_admin</span></td><td>Revenue, recent orders/sellers, key metrics</td></tr>
-            <tr><td>Orders</td><td><span class="status-complete">✅</span></td><td><span class="tag tag-role">super_admin</span> <span class="tag tag-role">ops_admin</span></td><td>Live feed, 6-stage pipeline, payment verification</td></tr>
-            <tr><td>Dispatch Tracking</td><td><span class="status-complete">✅</span></td><td><span class="tag tag-role">super_admin</span> <span class="tag tag-role">ops_admin</span></td><td>Mark shipped with delivery partner, tracking #, customer links</td></tr>
-            <tr><td>Products</td><td><span class="status-complete">✅</span></td><td><span class="tag tag-role">super_admin</span> <span class="tag tag-role">catalog_admin</span></td><td>CRUD, image upload, CSV bulk import, soft delete</td></tr>
-            <tr><td>Sellers</td><td><span class="status-complete">✅</span></td><td><span class="tag tag-role">super_admin</span> <span class="tag tag-role">catalog_admin</span></td><td>CRUD, logo upload, product count tracking</td></tr>
-            <tr><td>Customers</td><td><span class="status-complete">✅</span></td><td><span class="tag tag-role">super_admin</span> <span class="tag tag-role">ops_admin</span></td><td>User profiles, order history, read-only</td></tr>
-            <tr><td>Admins</td><td><span class="status-complete">✅</span></td><td><span class="tag tag-role">super_admin</span></td><td>Add/remove admins, assign roles</td></tr>
-            <tr><td>Reports</td><td><span class="status-complete">✅</span></td><td><span class="tag tag-role">super_admin</span> <span class="tag tag-role">ops_admin</span> <span class="tag tag-role">catalog_admin</span></td><td>Sales insights, inventory reports, CSV export</td></tr>
-            <tr><td>Audit Logging</td><td><span class="status-complete">✅</span></td><td>All admin writes</td><td>Firestore audit_logs collection</td></tr>
+            <tr><td>Dashboard</td><td><span class="status-complete">✅</span></td><td><span class="tag tag-role">super_admin</span> <span class="tag tag-role">ops_admin</span></td><td>Revenue, recent orders, recent customers, stock on orders</td></tr>
+            <tr><td>Orders</td><td><span class="status-complete">✅</span></td><td><span class="tag tag-role">super_admin</span> <span class="tag tag-role">ops_admin</span></td><td>Order drawer, payment verification, refunds, customer messages, replace an item</td></tr>
+            <tr><td>Dispatch</td><td><span class="status-complete">✅</span></td><td><span class="tag tag-role">super_admin</span> <span class="tag tag-role">ops_admin</span></td><td>Mark shipped with partner and tracking; edit tracking later</td></tr>
+            <tr><td>Products</td><td><span class="status-complete">✅</span></td><td><span class="tag tag-role">super_admin</span> <span class="tag tag-role">catalog_admin</span></td><td>Edit, photos, CSV and ZIP bulk upload, alternate names, pre-launch</td></tr>
+            <tr><td>Reviews</td><td><span class="status-complete">✅</span></td><td><span class="tag tag-role">super_admin</span> <span class="tag tag-role">ops_admin</span></td><td>Approve customer reviews, add offline reviews</td></tr>
+            <tr><td>Reading lists &amp; guides</td><td><span class="status-complete">✅</span></td><td><span class="tag tag-role">super_admin</span> <span class="tag tag-role">catalog_admin</span></td><td>Write and publish lists and guides</td></tr>
+            <tr><td>Customers</td><td><span class="status-complete">✅</span></td><td><span class="tag tag-role">super_admin</span> <span class="tag tag-role">ops_admin</span></td><td>Profiles, orders, addresses</td></tr>
+            <tr><td>Reports</td><td><span class="status-complete">✅</span></td><td><span class="tag tag-role">super_admin</span> <span class="tag tag-role">ops_admin</span> <span class="tag tag-role">catalog_admin</span></td><td>Sales, stock with publishers, searches with no results</td></tr>
+            <tr><td>Sellers</td><td><span class="status-complete">✅</span></td><td><span class="tag tag-role">super_admin</span> <span class="tag tag-role">catalog_admin</span></td><td>Seller records and approval</td></tr>
+            <tr><td>Admins</td><td><span class="status-complete">✅</span></td><td><span class="tag tag-role">super_admin</span></td><td>Add and remove admins, assign roles</td></tr>
+            <tr><td>Audit logging</td><td><span class="status-complete">✅</span></td><td>All admin writes</td><td>Firestore audit_logs collection</td></tr>
           </tbody>
         </table>
       </div>
@@ -1102,13 +1221,13 @@
         <table class="feature-table">
           <thead><tr><th>Setting</th><th>Scope</th><th>Firestore Doc</th><th>Effect</th></tr></thead>
           <tbody>
-            <tr><td>Site Launch</td><td>super_admin</td><td>settings/site_launch</td><td>Toggle storefront online/offline (coming-soon gate)</td></tr>
-            <tr><td>Seller Portal</td><td>super_admin</td><td>settings/seller_portal</td><td>Toggle /seller between live portal and coming-soon</td></tr>
-            <tr><td>Business Settings</td><td>super_admin</td><td>settings/business</td><td>UPI VPA, WhatsApp, discount tiers, GST — no deploy needed</td></tr>
-            <tr><td>Marketplace Verticals</td><td>super_admin</td><td>settings/verticals</td><td>Show/hide clothing, perfume, umrah categories</td></tr>
-            <tr><td>Best Sellers</td><td>super_admin</td><td>settings/bestsellers</td><td>Recompute ranking from orders</td></tr>
-            <tr><td>Homepage Social</td><td>super_admin</td><td>settings/social</td><td>Instagram reel IDs for homepage carousel</td></tr>
-            <tr><td>Delivery Partners</td><td>super_admin</td><td>settings/delivery_partners</td><td>Courier list with tracking URL patterns</td></tr>
+            <tr><td>Site Launch</td><td>super_admin</td><td>settings/site_launch</td><td>Storefront online or coming-soon</td></tr>
+            <tr><td>Seller Portal</td><td>super_admin</td><td>settings/seller_portal</td><td>Live portal or coming-soon</td></tr>
+            <tr><td>Business Settings</td><td>super_admin</td><td>settings/business</td><td>Delivery fee and free threshold, discount mode, publisher discounts, marketplace fee, backup UPI, store pickup, grievance officer</td></tr>
+            <tr><td>Razorpay</td><td>super_admin</td><td>settings_private</td><td>Gateway keys and on/off, saved through a Cloud Function</td></tr>
+            <tr><td>Telegram Alerts</td><td>super_admin</td><td>settings_private</td><td>Bot token and chat, saved through a Cloud Function</td></tr>
+            <tr><td>Delivery Partners</td><td>super_admin</td><td>settings/delivery_partners</td><td>Partner list with tracking URL patterns</td></tr>
+            <tr><td>Homepage Social</td><td>super_admin</td><td>settings/social</td><td>Instagram reels for the homepage</td></tr>
           </tbody>
         </table>
       </div>
@@ -1138,36 +1257,38 @@
       <table>
         <thead><tr><th>Layer</th><th>Technology</th><th>Notes</th></tr></thead>
         <tbody>
-          <tr><td>Hosting</td><td>Firebase Hosting</td><td>GitHub Actions CI/CD, push to main auto-deploys</td></tr>
-          <tr><td>Frontend</td><td>Vanilla JS, HTML, CSS</td><td>No bundler, no framework — every file served as-is</td></tr>
-          <tr><td>Auth</td><td>Firebase Authentication</td><td>Google Sign-In + Phone OTP, optional</td></tr>
-          <tr><td>Database</td><td>Cloud Firestore</td><td>Orders, users, products, sellers, settings, audit logs</td></tr>
-          <tr><td>Storage</td><td>Firebase Storage</td><td>Product covers, seller logos</td></tr>
-          <tr><td>Notifications</td><td>Telegram Bot + WhatsApp</td><td>Client-side HTTP POST (best-effort)</td></tr>
-          <tr><td>Email</td><td>FormSubmit.co</td><td>Order receipts (best-effort)</td></tr>
-          <tr><td>Payments</td><td>UPI push</td><td>Mobile deep links; Desktop QR code</td></tr>
-          <tr><td>Testing</td><td>Jest 29 (Node)</td><td>1,161 tests, gates all CI deploys</td></tr>
+          <tr><td>Hosting</td><td>Firebase Hosting + CDN</td><td>Static pages and photos cached at the edge, cleared on every deploy</td></tr>
+          <tr><td>Frontend</td><td>Vanilla JS, HTML, CSS</td><td>No bundler, no framework; clean URLs</td></tr>
+          <tr><td>Backend</td><td>Cloud Functions (Node 24, asia-south1)</td><td>27 functions: Razorpay, Telegram, product, list and guide pages, reviews, Merchant feed, share images</td></tr>
+          <tr><td>Auth</td><td>Firebase Authentication</td><td>Google Sign-In and phone OTP, optional</td></tr>
+          <tr><td>Database</td><td>Cloud Firestore</td><td>Source of truth; localStorage only caches the cart</td></tr>
+          <tr><td>Storage</td><td>Firebase Storage</td><td>Product photos, served through /img</td></tr>
+          <tr><td>Payments</td><td>Razorpay + UPI</td><td>Razorpay with webhooks and reconciliation; manual UPI as fallback</td></tr>
+          <tr><td>Notifications</td><td>Telegram + WhatsApp</td><td>Telegram sent server-side; WhatsApp links for customers</td></tr>
+          <tr><td>Analytics</td><td>Firebase Analytics (GA4)</td><td>Storefront events</td></tr>
+          <tr><td>Testing</td><td>Jest</td><td>4,208 tests in 178 suites, gates every deploy</td></tr>
         </tbody>
       </table>
     </div>
 
     <h2 class="section-title">Project Structure</h2>
     <div class="tree">al-amanah-store-india/
-├── __tests__/                    # 1,161+ unit tests (20+ suites)
+├── __tests__/                    # 4,208 tests in 178 suites
 ├── admin/                        # Admin portal SPA
 ├── seller/                       # Seller Central SPA
+├── functions/                    # Cloud Functions (Node 24)
+├── templates/                    # Server-rendered page templates
 ├── js/
-│   ├── core/                    # Singletons: auth, config, business settings
-│   ├── domain/                  # Pure business logic (no DOM, no Firebase)
-│   ├── infrastructure/          # Firebase, localStorage adapters
-│   ├── components/              # UI widgets (auth modal, cart, checkout)
+│   ├── core/                    # Config, business settings, utils
+│   ├── domain/                  # Pure logic: cart, pricing, orders, reviews
+│   ├── infrastructure/          # Firestore REST, local store
+│   ├── components/              # UI widgets
 │   ├── apps/                    # App-level bootstraps
-│   └── pages/                   # Per-page boot scripts
+│   └── pages/                   # Per-page scripts
 ├── css/                         # base/ · components/ · pages/
-├── data/                        # catalog.js, product-descriptions.js
-├── config/site-config.js        # Business constants
-├── firestore.rules              # Deployed on every push to main
-└── scripts/                     # bump-versions.mjs, bootstrap-firestore.mjs</div>
+├── config/site-config.js        # Business constant defaults
+├── firestore.rules · storage.rules
+└── scripts/                     # Pre-render, sync, photo and deploy scripts</div>
 
     <h2 class="section-title">Key Globals</h2>
     <div class="table-wrap">
@@ -1177,9 +1298,8 @@
           <tr><td><code>window.SITE_CONFIG</code></td><td>config/site-config.js</td><td>Business constants</td></tr>
           <tr><td><code>window.AmanahConfig</code></td><td>js/core/config.js</td><td>Runtime config wrapper</td></tr>
           <tr><td><code>window.AmanahFirebase</code></td><td>js/firebase-service.js</td><td>Auth + Firestore wrapper</td></tr>
-          <tr><td><code>window.AmanahOrderStatusPipeline</code></td><td>js/domain/order-status-pipeline.js</td><td>Order status definitions</td></tr>
+          <tr><td><code>window.AmanahOrderStatus</code></td><td>js/domain/order-status.js</td><td>Order statuses for staff and customers</td></tr>
           <tr><td><code>window._storefrontPage</code></td><td>Page boot script</td><td>Per-page orchestration</td></tr>
-          <tr><td><code>BOOKS</code></td><td>data/catalog.js</td><td>Product catalog (no window prefix)</td></tr>
         </tbody>
       </table>
     </div>
@@ -1187,17 +1307,18 @@
     <h2 class="section-title">Business Constants</h2>
     <div class="code-block" id="configCode">
       <button class="copy-btn" data-copy="configCode">Copy</button>
-<span class="cmt">// config/site-config.js — overridable via settings/business</span>
-<span class="kw">upiVPA</span>: <span class="str">'iqbalmubashshir@icici'</span>
-<span class="kw">upiPayee</span>: <span class="str">'Mubashshir Iqbal'</span>
-<span class="kw">whatsapp</span>: <span class="str">'+919810147344'</span>
-<span class="kw">shopOrderEmail</span>: <span class="str">'info.amanahindia@gmail.com'</span>
+<span class="cmt">// config/site-config.js · overridable via settings/business</span>
+<span class="kw">shopOrderEmail</span>: <span class="str">'support@shopamanah.in'</span>
+<span class="kw">discountMode</span>: <span class="str">'none'</span>   <span class="cmt">// sale prices only; Admin sets cart-wide discounts</span>
+<span class="kw">publisherDiscounts</span>: []
 
 <span class="kw">marketplace</span>: {
-  <span class="kw">deliveryFlat</span>: <span class="str">79</span>,
-  <span class="kw">deliveryFreeMin</span>: <span class="str">499</span>,
-  <span class="kw">commissionPct</span>: <span class="str">15</span>
+  <span class="kw">deliveryFlat</span>: <span class="str">59</span>,
+  <span class="kw">deliveryFreeMin</span>: <span class="str">249</span>,
+  <span class="kw">commissionPct</span>: <span class="str">10</span>,
+  <span class="kw">marketplaceFeePct</span>: <span class="str">2</span>
 }
+<span class="kw">fulfilment</span>: { <span class="kw">handlingDays</span>: 1–2, <span class="kw">transitDays</span>: 6–8, <span class="kw">returnDays</span>: <span class="str">7</span> }
     </div>
   </section>
 
@@ -1227,7 +1348,12 @@
             <tr><td><code>settings/verticals</code></td><td>Admin Settings</td><td>verticals-visibility.js</td><td>Category visibility</td></tr>
             <tr><td><code>settings/site_launch</code></td><td>Admin Settings</td><td>site-launch-gate.js</td><td>Site online/offline</td></tr>
             <tr><td><code>settings/seller_portal</code></td><td>Admin Settings</td><td>seller-portal-gate.js</td><td>Seller portal visibility</td></tr>
-            <tr><td><code>settings/delivery_partners</code></td><td>Admin Settings</td><td>Dispatch modals</td><td>Courier configuration</td></tr>
+            <tr><td><code>settings/delivery_partners</code></td><td>Admin Settings</td><td>Dispatch modals</td><td>Delivery partner configuration</td></tr>
+            <tr><td><code>reviews</code></td><td>submitReview function</td><td>Product pages, admin</td><td>Customer reviews and ratings</td></tr>
+            <tr><td><code>reading_lists</code> · <code>guides</code></td><td>Admin</td><td>/lists, /guides</td><td>Curated lists and guides</td></tr>
+            <tr><td><code>payment_sessions</code></td><td>Razorpay functions</td><td>Functions</td><td>Online payments before they become orders</td></tr>
+            <tr><td><code>product_slugs</code></td><td>assignProductSlug function</td><td>productPage function</td><td>/product/{slug} lookup</td></tr>
+            <tr><td><code>search_misses</code></td><td>searchMiss function</td><td>Admin reports</td><td>Searches with no results</td></tr>
           </tbody>
         </table>
       </div>
@@ -1252,9 +1378,9 @@
 
     <div id="sub-testing" class="sub-tab-panel">
       <div class="card-grid">
-        <div class="info-card"><h3>1,161 Tests</h3><p>Jest 29 in Node.js environment — no DOM required for domain layer.</p></div>
-        <div class="info-card"><h3>20+ Suites</h3><p>Mirror source tree: domain, core, infrastructure, components, notification.</p></div>
-        <div class="info-card"><h3>CI Gates</h3><p>All deploys require tests to pass — PR-preview and main-deploy workflows.</p></div>
+        <div class="info-card"><h3>4,208 Tests</h3><p>Jest in Node. The domain layer needs no DOM.</p></div>
+        <div class="info-card"><h3>178 Suites</h3><p>Mirror the source tree, plus security and functions suites that pin rules and headers.</p></div>
+        <div class="info-card"><h3>CI Gates</h3><p>Tests, Prettier and a coverage floor on every pull request; deploys need them to pass.</p></div>
       </div>
       <div class="card">
         <p><strong>Test directories:</strong></p>
@@ -1274,7 +1400,7 @@
     </div>
 
     <div id="sub-notifications" class="sub-tab-panel">
-      <h3 style="font-family:var(--font-display);margin-bottom:12px">Telegram Bot (@AlQuranEducationBot)</h3>
+      <h3 style="font-family:var(--font-display);margin-bottom:12px">Telegram alerts (sent by Cloud Functions)</h3>
       <div class="table-wrap">
         <table>
           <thead><tr><th>Event</th><th>Trigger</th><th>Content</th></tr></thead>
@@ -1287,7 +1413,7 @@
         </table>
       </div>
       <div class="card" style="margin-top:16px">
-        <p><strong>WhatsApp &amp; Email:</strong> Auto-opens wa.me link after checkout with itemized order. Order receipts via FormSubmit.co (best-effort, 10-second timeout, never blocks checkout).</p>
+        <p><strong>WhatsApp:</strong> customers get wa.me links for order help and review requests. The bot token and chat are set in Admin → Settings → Telegram alerts, never in client code.</p>
       </div>
     </div>
   </section>
@@ -1299,9 +1425,9 @@
       <table>
         <thead><tr><th>Trigger</th><th>Workflow</th><th>Jobs</th></tr></thead>
         <tbody>
-          <tr><td>Pull request to main</td><td><code>.github/workflows/pr-preview.yml</code></td><td>test → deploy-preview</td></tr>
-          <tr><td>Push to main</td><td><code>.github/workflows/main-deploy.yml</code></td><td>test → deploy + firestore rules</td></tr>
-          <tr><td>Manual</td><td>Bootstrap Admin (workflow_dispatch)</td><td>Seed Firestore data</td></tr>
+          <tr><td>Pull request to main</td><td><code>.github/workflows/pr-quality-gate.yml</code></td><td>Tests, Prettier, coverage floor</td></tr>
+          <tr><td>Push to main</td><td><code>.github/workflows/main-deploy.yml</code></td><td>Rules, functions, pre-rendered pages, hosting</td></tr>
+          <tr><td>Product photos</td><td><code>.github/workflows/product-photos.yml</code></td><td>Photo sync</td></tr>
         </tbody>
       </table>
     </div>
@@ -1309,11 +1435,11 @@
     <div class="card-grid">
       <div class="info-card">
         <h3>Path Filters</h3>
-        <p>CI runs when HTML, CSS, JS, admin, seller, data, config, firestore.rules, or workflow files change. README, docs/, scripts/ skip CI on main.</p>
+        <p>CI runs on a self-hosted runner. Every pull request must pass the quality gate before it can merge.</p>
       </div>
       <div class="info-card">
         <h3>Cache Busting</h3>
-        <p>Every commit auto-bumps <code>?v=20260701t</code> in all HTML via pre-commit hook. Ensures fresh JS/CSS (1-hour browser cache).</p>
+        <p>The pre-commit hook formats staged files and rewrites per-asset <code>?v=</code> content hashes in every HTML page. The CDN cache is cleared on deploy.</p>
       </div>
     </div>
 
@@ -1322,23 +1448,23 @@
       <table>
         <thead><tr><th>Metric</th><th>Value</th></tr></thead>
         <tbody>
-          <tr><td>Codebase Size</td><td>~8,977 KB</td></tr>
-          <tr><td>Product Catalog</td><td>150+ products</td></tr>
-          <tr><td>Test Coverage</td><td>1,161 tests across 20+ suites</td></tr>
-          <tr><td>Admin Roles</td><td>3 (super_admin, ops_admin, catalog_admin)</td></tr>
-          <tr><td>Order Statuses</td><td>6 stages</td></tr>
-          <tr><td>Active Sellers</td><td>4 (Manshurat, Good Tree, Alif, Aariz)</td></tr>
-          <tr><td>Marketplace Verticals</td><td>4 (Books, Clothing, Attar, Umrah)</td></tr>
-          <tr><td>Discount Tiers</td><td>5 (5–20% based on MRP)</td></tr>
-          <tr><td>Notifications</td><td>Telegram, WhatsApp, Email</td></tr>
+          <tr><td>Product catalog</td><td>435 products (Google Merchant feed, Nov 22)</td></tr>
+          <tr><td>Tests</td><td>4,208 in 178 suites, all passing</td></tr>
+          <tr><td>Cloud Functions</td><td>27</td></tr>
+          <tr><td>Admin roles</td><td>3 (super_admin, ops_admin, catalog_admin)</td></tr>
+          <tr><td>Order statuses</td><td>7 for staff, 5 stages for customers</td></tr>
+          <tr><td>Sellers</td><td>1 (Amanah); others verified before onboarding</td></tr>
+          <tr><td>Delivery</td><td>₹59 under ₹249, free above; free store pickup</td></tr>
+          <tr><td>Payments</td><td>Razorpay, manual UPI</td></tr>
+          <tr><td>Commits</td><td>505</td></tr>
         </tbody>
       </table>
     </div>
 
     <div class="summary-footer">
-      <h2>Amanah India v1.7</h2>
-      <p>Fully-functional, production-ready serverless Islamic e-commerce marketplace.</p>
-      <p>Built June 15 – July 1, 2026 · 136+ commits · SOLID architecture · No bundler, no framework</p>
+      <h2>Amanah India v0.15</h2>
+      <p>Live online store for Islamic books and merchandise.</p>
+      <p>Built since June 2026 · 505 commits · 15 releases · No bundler, no framework</p>
       <div class="status">Operational — <a href="https://shopamanah.in" target="_blank" rel="noopener">shopamanah.in</a></div>
     </div>
   </section>
@@ -1455,7 +1581,7 @@
       });
     });
 
-    var latest = document.querySelector('.timeline-item[data-version="1.7"]');
+    var latest = document.querySelector('.timeline-item[data-version="0.15"]');
     if (latest) {
       latest.classList.add('open');
       var latestHeader = latest.querySelector('.timeline-header');
@@ -1560,7 +1686,7 @@
         var embedded = document.getElementById('embedded-md');
         var text = embedded ? embedded.textContent.trim() : '';
         if (text) {
-          downloadBlob(text, 'Amanah-India-Work-Summary-v1.7.md', 'text/markdown');
+          downloadBlob(text, 'Amanah-India-Work-Summary-v0.15.md', 'text/markdown');
         }
       });
     }
@@ -1593,445 +1719,159 @@
 })();
 </script>
 
-<script type="text/plain" id="embedded-md"># Amanah India — Complete Work Summary
+<script type="text/plain" id="embedded-md"># Amanah India · Work Summary
 
-**Project:** E-Commerce marketplace for Islamic merchandise  
-**Live URL:** https://shopamanah.in  
-**Repository:** https://github.com/iqbalmuddassir/al-amanah-store-india  
-**Promoted by:** Manshurat Publishers  
-**Build period:** June 15 – July 1, 2026  
-**Current version:** v1.7  
-**Last updated:** July 1, 2026  
-**Status:** ✅ Live and operational
+Updated November 22, 2026 · v0.15 · https://shopamanah.in
 
----
+## Overview
 
-## Table of Contents
+Amanah is the online store for Islamic books and merchandise, run by Amanah E Cart Pvt. Ltd. and promoted by Manshurat Publishers. Amanah is the only seller today; the multi-seller portal is built, and other sellers will be verified before onboarding.
 
-1. [Executive Summary](#executive-summary)
-2. [Key Metrics](#key-metrics)
-3. [Release Timeline](#release-timeline)
-4. [Current Features](#current-features)
-5. [Technical Architecture](#technical-architecture)
-6. [Database & Security](#database--security)
-7. [Testing & Quality Assurance](#testing--quality-assurance)
-8. [Deployment & CI/CD](#deployment--cicd)
-9. [Major Engineering Workstreams](#major-engineering-workstreams)
-10. [Planned Enhancements](#planned-enhancements)
-11. [Documentation Index](#documentation-index)
-12. [Conclusion](#conclusion)
+Pages are plain HTML and JavaScript on Firebase Hosting behind the CDN. Firestore is the source of truth. 27 Cloud Functions handle Razorpay, Telegram alerts, server-rendered product, reading-list and guide pages, reviews and the Google Merchant feed.
 
----
-
-## Executive Summary
-
-**Amanah India** is a production-ready, serverless e-commerce marketplace for Indian Muslim brands — Islamic books, ethnic wear, attar, and Umrah services. The platform is **100% static** (no backend server required), hosted on Firebase Hosting with GitHub Actions CI/CD.
-
-The system comprises three applications:
-
-| Application | URL | Purpose |
-|-------------|-----|---------|
-| Customer Storefront | https://shopamanah.in | Browse, cart, checkout, profile, order tracking |
-| Admin Portal | https://shopamanah.in/admin | Role-gated operations, CMS, settings |
-| Seller Central | https://shopamanah.in/seller | Self-service seller dashboard (portal-gated) |
-
-**Core design principles:**
-- No bundler, no framework — vanilla JS/HTML/CSS served as-is
-- localStorage primary for cart and orders; Firestore best-effort sync
-- Guest checkout fully supported — no auth required
-- Layered clean architecture: domain → infrastructure → components → apps → pages
-- 1,161 unit tests gate every deployment
-
-**Books vertical is live.** Clothing, attar/perfume, and Umrah verticals exist in the UI but are hidden by default until a super admin enables them via `settings/verticals`.
-
----
-
-## Key Metrics
+## Numbers
 
 | Metric | Value |
-|--------|-------|
-| **Version** | v1.7 |
-| **Releases shipped** | 7 (v1.0 – v1.7) |
-| **Git commits (since June 2026)** | 222+ |
-| **Unit tests** | 1,161 (22 test suites) |
-| **Product catalog** | 155 products |
-| **Active sellers** | 4 (Manshurat, Good Tree, Alif, Aariz) |
-| **Admin roles** | 3 (super_admin, ops_admin, catalog_admin) |
-| **Order pipeline stages** | 6 (admin/seller), 5 (customer view) |
-| **Marketplace verticals** | 4 (Books live; Clothing, Attar, Umrah gated) |
-| **Discount tiers** | 5 (5–20% based on MRP) |
-| **Codebase size** | ~1.5 MB (JS, HTML, CSS) |
-| **Hosting uptime** | 99.9% (Firebase Hosting SLA) |
-| **Notifications** | Telegram, WhatsApp, Email (FormSubmit) |
-
----
-
-## Release Timeline
-
-### v1.7 — Dispatch Tracking & Storefront Polish (July 1, 2026)
-
-- **Dispatch tracking MVP:** Admin/seller mark orders shipped with delivery partner, tracking number, and dispatch date
-- **Delivery partners settings:** Super-admin manages courier list in Firestore (`settings/delivery_partners`) — never hardcoded
-- **Storefront UI:** Coffee palette color update, alignment polish, favicon, checkout layout, marquee gating
-- **Seller & Admin fixes:** Unified Add/Edit product UI, permission-denied errors resolved, featured toggle hidden from sellers
-- **Single-order refresh:** Order detail sheet re-fetches tracking data on open (best-effort)
-- **CI/CD polish:** Split workflows (PR-preview vs main-deploy), Firebase deploy auth restored
-
-### v1.6 — Storefront Revamp & Custom-Domain Auth (June 24, 2026)
-
-- **Storefront redesign:** New navigation, homepage revamp, filterable shop catalog, light-first theme, About & Contact pages
-- **Auth fixes:** Google sign-in restored on custom domain (`shopamanah.in`) via authDomain + CSP frame-src fixes
-- **Super-admin CMS:** About/Contact pages togglable without redeploy
-- **Seller portal stabilization:** Gate no longer hides live dashboard when enabled
-
-### v1.5 — Unit Test Suite & Agent Docs (June 22, 2026)
-
-- **Comprehensive testing:** 1,161 tests across 22 modules (Jest 29)
-- **Tests in CI:** Jest runs on every pull request and gates all deploys
-- **Documentation:** CLAUDE.md refreshed with full codebase inventory; AGENTS.md guide for AI assistants
-
-### v1.4 — Multi-App Refactor & Business Settings (June 21, 2026)
-
-- **Per-app auth isolation:** Separate Firebase instances for admin, seller, storefront (sign-in no longer bleeds across apps)
-- **Business settings panel:** Runtime-editable config (UPI VPA, WhatsApp, discount tiers, GST) via Firestore `settings/business` — **no deploy required**
-- **Admin improvements:** View/edit mode toggle, cancelled-order filters, seller-wise bulk delete, site launch gate
-- **Storefront polish:** Cart qty stepper restored, New/Sale tags, editor-picks re-render, checkout parity
-
-### v1.3 — Clean Architecture Refactor (June 19, 2026)
-
-- **SOLID redesign:** Layered architecture (domain → infrastructure → components → apps → pages)
-- **Directory restructuring:** `js/` organized by concern; `css/` split into base/components/pages
-- **URL renames:** `shop.html` → `catalog.html`, `product.html` → `product-detail.html`, `sell.html` → `become-a-seller.html`
-- **Bug fixes:** WhatsApp FAB restoration, seller login unblock, version bump script auto-discovery
-
-### v1.2 — Seller Fulfillment & Asset Protection (June 19, 2026)
-
-- **Seller orders:** Per-seller order breakdown, per-seller fulfilment stages, seller-attributed checkout items
-- **Asset security:** CSS/canvas watermarks on book covers, interaction blockers (context menu, drag)
-- **Developer experience:** `bump-versions.mjs` cache-busting script, `.githooks/pre-commit` auto-versioning
-
-### v1.1 — Admin & Seller Portals (June 18, 2026)
-
-- **Admin portal MVP:** Dashboard, orders, products, sellers, customers, admins, reports sections
-- **Access control:** Google Sign-In gated by Firestore `admins/{uid}` roles
-- **Seller portal:** Registration with admin approval, self-service dashboard, product CSV upload, live order management
-- **Order pipeline:** 6-stage fulfilment (pending_verification → confirmed → shipped → in_transit → out_for_delivery → delivered)
-- **Notifications:** Telegram bot alerts, order receipts, CSV export
-
-### v1.0 — Customer Portal (June 15, 2026)
-
-- **Customer features:** Profile page, order history, 5-stage status tracking, cross-device sync, multi-address support
-- **Theme:** Minimalist Islamic literature design (luxe black & gold, dark/light mode)
-- **Payments:** UPI push payment (mobile deep links, desktop QR code, customer self-reports)
-- **Security:** Content Security Policy, asset watermarks, interaction blockers
-
----
-
-## Current Features
-
-### Customer Storefront
-
-| Feature | Status | Details |
-|---------|--------|---------|
-| Homepage | ✅ Complete | Hero banner, editor picks, newly launched preview, social reels carousel, bestseller tiles |
-| Catalog (`/catalog`) | ✅ Complete | 155 products, multi-parameter filters (sort, age, language, price, new/bestseller), search |
-| Product Detail | ✅ Complete | Full specs, add-to-cart, qty controls, related products, image gallery |
-| Shopping Cart | ✅ Complete | localStorage primary, Firestore optional sync, qty controls, pricing breakdown |
-| Checkout | ✅ Complete | 4-step flow (review → delivery → UPI → confirmation), guest checkout supported |
-| UPI Payment | ✅ Complete | Mobile: deep links (GPay, PhonePe, Paytm, BHIM); Desktop: QR code, UPI ID copy |
-| Order History (`/profile`) | ✅ Complete | All past orders, 5-stage status tracker, cross-device sync (guest orders follow login) |
-| Payment Proof | ✅ Complete | One-time UPI transaction ID submission, self-healing if checkout save failed |
-| Order Cancellation | ✅ Complete | Customers can cancel pre-shipment from order sheet |
-| Order Receipt | ✅ Complete | Downloadable HTML receipt for customer and admin |
-| Dispatch Tracking | ✅ Complete | Track shipment link from order detail sheet (opens carrier tracking page) |
-| Authentication | ✅ Complete | Google Sign-In + Phone OTP, optional (guest checkout supported) |
-| Profile Management | ✅ Complete | Display name, mobile, multi-address support, dark/light mode |
-| About Page | ✅ Complete | Brand story, super-admin visibility toggle (CMS editable without deploy) |
-| Contact Page | ✅ Complete | WhatsApp, email, support details |
-| Help Page | ✅ Complete | FAQ, shipping, payment, returns info |
-| Theme & UI | ✅ Complete | Coffee palette, Amiri/Cormorant Garamond fonts, mobile-first |
-| SEO | ✅ Complete | robots.txt, sitemap.xml, OpenGraph tags, canonical links, branded 404 page |
-
-### Admin Portal (`/admin`)
-
-| Feature | Status | Role Access | Details |
-|---------|--------|-------------|---------|
-| Dashboard | ✅ Complete | super_admin, ops_admin | Revenue, recent orders/sellers, key metrics |
-| Orders | ✅ Complete | super_admin, ops_admin | Live feed, 6-stage pipeline, payment verification |
-| Dispatch Tracking | ✅ Complete | super_admin, ops_admin | Mark shipped with delivery partner, tracking #, customer links |
-| Products | ✅ Complete | super_admin, catalog_admin | CRUD, image upload, CSV bulk import, soft delete |
-| Sellers | ✅ Complete | super_admin, catalog_admin | CRUD, logo upload, product count tracking |
-| Customers | ✅ Complete | super_admin, ops_admin | User profiles, order history, read-only |
-| Admins | ✅ Complete | super_admin only | Add/remove admins, assign roles |
-| Reports | ✅ Complete | super_admin, ops_admin, catalog_admin | Sales insights, inventory reports, CSV export |
-| Settings | ✅ Complete | super_admin only | See Admin Settings below |
-| Audit Logging | ✅ Complete | All admin writes | Firestore `audit_logs` collection |
-
-#### Admin Settings (Runtime Configuration — no deploy required)
-
-| Setting | Firestore Doc | Effect |
-|---------|---------------|--------|
-| Site Launch | `settings/site_launch` | Toggle storefront online/offline (coming-soon gate) |
-| Seller Portal | `settings/seller_portal` | Toggle `/seller` between live portal and coming-soon |
-| Business Settings | `settings/business` | UPI VPA, WhatsApp, email, discount tiers, GST, shipping rates |
-| Marketplace Verticals | `settings/verticals` | Show/hide clothing, perfume, umrah categories |
-| Best Sellers | `settings/bestsellers` | Recompute ranking from orders; powers "Best selling" sort |
-| Homepage Social | `settings/social` | Instagram reel IDs for homepage carousel |
-| Delivery Partners | `settings/delivery_partners` | Courier list with tracking URL patterns |
-
-### Seller Portal (`/seller`)
-
-| Feature | Status | Details |
-|---------|--------|---------|
-| Registration | ✅ Complete | Google Sign-In with admin approval gate |
-| Dashboard | ✅ Complete | Revenue, order count, bestseller products, mobile-friendly |
-| Products | ✅ Complete | CSV upload, CRUD, image upload, seller-wise bulk delete |
-| Orders | ✅ Complete | Live feed, per-seller fulfilment pipeline, dispatch modal |
-| Order Export | ✅ Complete | CSV download with date filter |
-| Portal Gate | ✅ Complete | Super-admin toggle; coming-soon when disabled |
-
----
-
-## Technical Architecture
-
-### Stack
-
-| Layer | Technology | Notes |
-|-------|-----------|-------|
-| Hosting | Firebase Hosting | GitHub Actions CI/CD, push to `main` auto-deploys |
-| Frontend | Vanilla JS, HTML, CSS | No bundler, no framework |
-| Auth | Firebase Authentication | Google Sign-In + Phone OTP, optional |
-| Database | Cloud Firestore | Orders, users, products, sellers, settings, audit logs |
-| Storage | Firebase Storage | Product covers, seller logos |
-| Notifications | Telegram Bot + WhatsApp | Client-side HTTP POST (best-effort) |
-| Email | FormSubmit.co | Order receipts (best-effort) |
-| Payments | UPI push | Mobile deep links; Desktop QR code |
-| Testing | Jest 29 (Node) | 1,161 tests, gates all CI deploys |
-
-### Layered Architecture
-
-```
-pages → apps → components → domain / infrastructure → core
-```
-
-- **`js/domain/`** — Pure business logic (no DOM, no Firebase). Fully testable in Node.
-- **`js/infrastructure/`** — Firebase and localStorage adapters only.
-- **`js/core/`** — Singletons (`AmanahConfig`) and pure utilities.
-- **`js/components/`** — Reusable UI widgets (cart, checkout, auth modal, etc.).
-- **`js/apps/`** — App-level bootstraps (admin, seller, storefront chrome).
-- **`js/pages/`** — Per-page orchestration scripts.
-
-### Key Globals
-
-| Global | Source | Purpose |
-|--------|--------|---------|
-| `window.SITE_CONFIG` | `config/site-config.js` | Business constants |
-| `window.AmanahConfig` | `js/core/config.js` | Runtime config wrapper (reads Firestore) |
-| `window.AmanahFirebase` | `js/firebase-service.js` | Auth + Firestore wrapper |
-| `window.AmanahOrderStatusPipeline` | `js/domain/order-status-pipeline.js` | Order status definitions |
-| `window._storefrontPage` | Page boot script | Per-page orchestration |
-| `BOOKS` | `data/catalog.js` | Product catalog (155 entries) |
-
-### Order Pipeline
-
-**Customer view:**
-```
-Processing → Dispatched → In Transit → Out for Delivery → Delivered (or Cancelled)
-```
-
-**Admin/Seller view:**
-```
-pending_verification → confirmed → shipped → in_transit → out_for_delivery → delivered
-```
-
-**Dispatch tracking (v1.7):**
-- Admin/Seller marks shipped via modal requiring delivery partner, tracking number, tracking URL, estimated delivery
-- Data stored in `orders/{id}.dispatch` or `orders/{id}.seller_fulfilment.{uid}.dispatch`
-- Delivery partners managed in `settings/delivery_partners` (Firestore-driven, never hardcoded)
-- Customer sees "Track shipment" button in order detail sheet
-
-### Business Constants (`config/site-config.js`)
-
-All values overridable at runtime via Firestore `settings/business` without redeploying:
-
-```
-UPI VPA:     iqbalmubashshir@icici
-Payee:       Mubashshir Iqbal
-WhatsApp:    +919810147344
-Email:       info.amanahindia@gmail.com
-Shipping:    ₹79 flat, FREE above ₹499 MRP
-Commission:  15% marketplace fee
-Discounts:   5 tiers (5–20% based on item MRP)
-```
-
----
-
-## Database & Security
-
-### Firestore Collections
-
-| Collection | Written by | Read by | Purpose |
-|------------|-----------|---------|---------|
-| `orders` | Checkout, payment proof | Admin, profile, seller | Customer orders + fulfilment |
-| `users` | Auth + profile | Admin customers | User profiles |
-| `products` | Admin CRUD | Storefront | Product catalog |
-| `sellers` | Admin + signup | Admin, storefront | Seller info |
-| `admins/{uid}` | Super_admin | Admin portal | Role assignments |
-| `audit_logs` | Admin writes | super_admin | Audit trail |
-| `settings/*` | Admin Settings | Various gates/CMS | Runtime configuration |
-
-### Security Rules Summary
-
-| Actor | Permissions |
-|-------|-------------|
-| Anyone (no auth) | Create orders, read public settings, read live products |
-| Signed-in customer | Read/update own orders, read/write own profile |
-| Approved seller | Read orders they fulfil, update own `seller_fulfilment.<uid>` |
-| `ops_admin` | Read/update all orders and users |
-| `catalog_admin` | Full CRUD on products and sellers |
-| `super_admin` | Everything + admins, settings writes, order deletes |
-
----
-
-## Testing & Quality Assurance
-
-| Scope | Count | Details |
-|-------|-------|---------|
-| Total tests | 1,161 | Jest 29, Node.js environment |
-| Test suites | 22 | Mirror source tree structure |
-| Coverage areas | Domain, core, infrastructure, components, notifications | Pure code — no Firebase/DOM mocks needed for domain |
-| CI gates | All deploys | PR-preview and main-deploy workflows |
-
-**Test directories:**
-- `__tests__/domain/` — pricing, order pipeline, cart, UPI, dispatch
-- `__tests__/core/` — business settings, delivery partners, utils
-- `__tests__/infrastructure/` — repositories
-- `__tests__/components/` — card renderers
-- `__tests__/notification/` — email, telegram, whatsapp
-- Plus: admin-utils, seller-utils, order-export, order-fulfilment, order-receipt
-
----
-
-## Deployment & CI/CD
-
-### Workflows
-
-| Trigger | Workflow | Jobs |
-|---------|----------|------|
-| Pull request to `main` | `.github/workflows/pr-preview.yml` | test → deploy-preview + PR comment |
-| Push to `main` | `.github/workflows/main-deploy.yml` | test → deploy + firestore rules |
-| Manual | Bootstrap Admin (`workflow_dispatch`) | Seed Firestore data |
-
-### Cache Busting
-
-Every commit auto-bumps `?v=20260701t` query strings in all HTML via `.githooks/pre-commit` hook (activates on `npm install`). Ensures users get fresh JS/CSS immediately (1-hour browser cache).
-
-### Security Headers
-
-Configured in `firebase.json`: Content-Security-Policy, X-Frame-Options, HSTS, Referrer-Policy, Permissions-Policy.
-
----
-
-## Major Engineering Workstreams
-
-### 1. Multi-App Refactor (Phases 0–3 complete)
-
-Tracked in `docs/multi-app-refactor-plan.md`:
-
-| Phase | Description | Status |
-|-------|-------------|--------|
-| 0 | Quick wins (dead code, cart key, strip unused scripts) | ✅ Done |
-| 1A | Per-app auth isolation (3 Firebase contexts) | ✅ Done |
-| 1 | Shared kernel (firebase-client, csv, utils, audit-log) | ✅ Done |
-| 2 | Storefront chrome extraction | ✅ Done |
-| 3 | Storefront page boot (replace monolithic catalog script) | ✅ Done |
-| 4–7 | Script manifests, split monoliths, HTML partials, esbuild bundles | Not started |
-
-### 2. Business Settings Runtime CMS
-
-Super admins edit UPI VPA, WhatsApp, discount tiers, GST, shipping, editor picks, and marketplace fees in Admin → Settings → Business Settings. Changes propagate to all connected clients within 5 minutes (localStorage cache TTL). **No redeploy required.**
-
-### 3. Feature Gates & CMS
-
-| Gate | Firestore Doc | Default | Behavior |
-|------|---------------|---------|----------|
-| Site launch | `settings/site_launch` | ON | Redirects storefront to coming-soon when disabled |
-| Seller portal | `settings/seller_portal` | ON | Redirects `/seller` to coming-soon when disabled |
-| Marketplace verticals | `settings/verticals` | OFF | Hides clothing, perfume, umrah until enabled |
-| Best sellers | `settings/bestsellers` | — | Homepage/catalog "Best selling" sort order |
-| Homepage social | `settings/social` | — | Instagram reel IDs for carousel |
-
-### 4. Dispatch Tracking (v1.7)
-
-- Shared dispatch modal (`js/components/dispatch-modal.js`) for admin and seller
-- Pure validation logic in `js/domain/dispatch-info.js`
-- Delivery partners CRUD in admin settings with enable/disable toggle
-- Customer tracking via external carrier link (no carrier API polling — deliberate v1 scope)
-
-### 5. Notifications
-
-**Telegram Bot (`@AlQuranEducationBot`):**
-
-| Event | Trigger |
-|-------|---------|
-| New Order | Checkout confirmation |
-| Payment Approved/Rejected | Admin action |
-| New Signup | First Google auth |
-
-**WhatsApp:** Auto-opens `wa.me` link after checkout with itemized order.  
-**Email:** FormSubmit.co order receipts (best-effort, 10-second timeout).
-
----
-
-## Planned Enhancements
-
-Documented in repo PRDs and TODO files — not yet implemented:
-
-| Item | Document | Priority | Summary |
-|------|----------|----------|---------|
-| Store copy & FAQ CMS | `docs/todo-store-copy-faq.md` | Planned | Move announcement bar, FAQ, hero copy to Firestore `settings/store_copy` |
-| Google Apps Script email relay | `docs/prd-google-apps-script-email.md` | High | Customer order confirmation emails without Blaze plan |
-| Open Graph banner image | `docs/prd-og-image.md` | Medium | 1200×630px social sharing image replacing square icon |
-| Multi-app phases 4–7 | `docs/multi-app-refactor-plan.md` | Low | Script manifests, split monoliths, optional esbuild |
-| Razorpay / automated payments | `docs/PRD.md` §11 | Future | Webhook-driven order confirmation |
-| PWA, wishlist, reviews | `docs/PRD.md` §11 | Future | Customer experience enhancements |
-
----
-
-## Documentation Index
-
-| File | Purpose |
-|------|---------|
-| `README.md` | Development setup, deployment, custom-domain auth checklist |
-| `CLAUDE.md` | Full codebase inventory, architecture, key files, Firestore schema |
-| `AGENTS.md` | AI assistant guide, conventions, code patterns, CI/CD |
-| `docs/PRD.md` | Product Requirements Document (v1.0 comprehensive spec) |
-| `docs/multi-app-refactor-plan.md` | Multi-app refactor tracking (phases 0–7) |
-| `docs/todo-store-copy-faq.md` | Planned store copy CMS |
-| `docs/prd-google-apps-script-email.md` | Planned email relay PRD |
-| `docs/prd-og-image.md` | Planned OG image PRD |
-| `docs/project-summary.html` | Interactive HTML summary with tabs |
-| `docs/amanah-work-summary.md` | This document |
-
----
-
-## Conclusion
-
-**Amanah India v1.7** is a fully-functional, production-ready serverless Islamic e-commerce marketplace. The platform has evolved through 7 releases over 17 days (June 15 – July 1, 2026), 222+ commits, and 1,161 unit tests gating every deployment.
-
-**What was built:**
-- Complete customer storefront with UPI checkout, order tracking, and guest support
-- Role-based admin portal with runtime CMS and dispatch tracking
-- Self-service seller portal with per-seller fulfilment
-- Clean layered architecture with comprehensive test coverage
-- CI/CD pipeline with PR previews and production auto-deploy
-
-**Live:** https://shopamanah.in  
-**Status:** ✅ Operational
-
----
-
-*Generated July 1, 2026 · Amanah India v1.7*
+|---|---|
+| Products | 435 |
+| Tests | 4,208 in 178 suites |
+| Releases | 15 (v0.1 to v0.15) |
+| Cloud Functions | 27 |
+| Commits | 505 |
+| Admin roles | super_admin, ops_admin, catalog_admin |
+
+## Releases
+
+### Next release · Publisher discounts (Merged Nov 22, 2026)
+
+- **Publisher discounts:** A percentage off per publisher, set in Admin, on top of sale prices
+
+### v0.15 · Store pickup, delivery dates & forgiving search (November 19, 2026)
+
+- **Store pickup:** Free pickup from the store as a delivery option
+- **Delivery dates:** Check an estimated delivery date for a PIN code before buying
+- **Search:** Finds books when the title is spelled differently, with "Did you mean"
+- **Speed:** Product cover shows in about 1.4 s on a mobile test, down from 3.7 s
+- **Accounts:** Guest orders link to the account with the same verified email
+- **Admin:** Offline reviews, browse-page FAQs, stock reports with publishers, editable grievance officer
+- **Series pages:** Each book series gets a page in reading order
+
+### v0.14 · Faster product pages & security fixes (November 9, 2026)
+
+- **Photos from the CDN:** Product photos served from /img on the shop domain, about 60 ms when cached
+- **Pages from the CDN:** Static pages cached at the edge and cleared on every deploy
+- **Security:** Tighter content security policy, image safety checks, a way to take a photo down
+
+### v0.13 · Reviews, reading lists, guides & admin orders (November 9, 2026)
+
+- **Customer reviews:** Customers who received an order review it from a WhatsApp link, My account or the product page; staff approve each one
+- **Star ratings:** On product pages, cards and search results
+- **Reading lists & guides:** Shoppable lists and guides, written in Admin
+- **Admin orders:** New order drawer, customer messages, tracking edits and a payments section
+
+### v0.12 · SEO, product URLs & Google Shopping (October 17, 2026)
+
+- **Product URLs:** One server-rendered page per product at /product/{slug}, old links redirect
+- **Per-product SEO:** Unique titles and descriptions, Book and Product structured data
+- **Browse pages:** Pre-rendered language, category, author and publisher pages
+- **Merchant feed:** /feeds/google.xml for Google Shopping free listings
+
+### v0.11 · Razorpay, pre-orders, discounts & wishlist (October 10, 2026)
+
+- **Razorpay checkout:** Online payments confirm orders automatically; manual UPI stays as the fallback
+- **Pre-orders:** Books can be ordered before launch
+- **Pricing:** Cart-wide discount modes, marketplace fee, free delivery threshold, live business settings
+- **Storefront:** Wishlist and list view, Buy Now, featured shelf
+- **Telegram alerts:** Sent by Cloud Functions instead of the browser
+
+### v0.10 · Analytics, catalog UX & legal policies (August 4, 2026)
+
+- **Policies:** Terms, privacy, shipping and returns, and grievance pages
+- **Catalog:** Dynamic filters, alternate names, unified CSV bulk upload
+- **Analytics:** Firebase Analytics (GA4)
+
+### v0.9 · Product galleries & clean launch (August 2, 2026)
+
+- **Images:** Image pipeline and multi-shot product galleries
+- **Catalog:** Canonical product schema, publisher kept separate from seller
+- **Quality:** PR quality gate, coverage gate, self-hosted runner
+
+### v0.8 · Dispatch tracking & storefront polish (July 1, 2026)
+
+- **Dispatch tracking:** Mark orders shipped with partner, tracking number and date
+- **Delivery partners:** Managed by super admins in Firestore
+- **CI/CD:** Separate PR-preview and main-deploy workflows
+
+### v0.7 · Storefront revamp & custom-domain auth (June 24, 2026)
+
+- **Storefront:** New navigation, homepage and filterable catalog
+- **Auth:** Google sign-in fixed on the custom domain
+
+### v0.6 · Unit test suite & agent docs (June 22, 2026)
+
+- **Testing:** 1,161 Jest tests gating every deploy
+- **Docs:** CLAUDE.md and AGENTS.md
+
+### v0.5 · Multi-app refactor & business settings (June 21, 2026)
+
+- **Auth isolation:** Separate Firebase instances for admin, seller and storefront
+- **Business settings:** Runtime config in Firestore, no deploy needed
+
+### v0.4 · Clean architecture refactor (June 19, 2026)
+
+- **Layers:** domain, infrastructure, components, apps, pages
+
+### v0.3 · Seller fulfilment & asset protection (June 19, 2026)
+
+- **Seller orders:** Per-seller order breakdown and fulfilment stages
+- **Assets:** Watermarks on book covers
+
+### v0.2 · Admin & seller portals (June 18, 2026)
+
+- **Admin portal:** Dashboard, orders, products, sellers, customers, admins, reports
+- **Seller portal:** Registration with admin approval, CSV upload, order management
+
+### v0.1 · Customer portal (June 15, 2026)
+
+- **Customer features:** Profile, order history, status tracking
+- **Payments:** UPI with mobile deep links and a desktop QR code
+
+## Storefront
+
+- **Homepage:** New launches, featured shelf, reading lists, recent reviews, browse shelves
+- **Catalog (/catalog):** 435 products, dynamic filters, list and grid views, search that forgives spelling
+- **Product pages:** Server-rendered at /product/{slug}, photo galleries, star ratings, related books, series
+- **Browse pages:** Language, category, author, publisher and series pages, pre-rendered
+- **Reading lists & guides:** Shoppable /lists and /guides written in Admin
+- **Wishlist:** Save books for later, synced for signed-in customers
+- **Cart & checkout:** Cart drawer, Buy Now, guest checkout, delivery fee with free threshold
+- **Payments:** Razorpay online checkout; manual UPI with QR code as fallback
+- **Pre-orders:** Order before launch; shown as Pre-ordered until it ships
+- **Store pickup:** Free pickup from the store as a delivery option
+- **Delivery dates:** Estimated date by PIN code before buying
+- **Orders:** Five-stage tracker, receipts, cancellation before shipping
+- **Reviews:** Review from a WhatsApp link, My account or the product page
+- **Authentication:** Google Sign-In and phone OTP, optional; guest orders join the account by verified email
+- **SEO:** Per-product titles and structured data, sitemaps, Google Merchant feed, llms.txt
+- **Policies:** Terms, privacy, shipping and returns, grievance
+
+## Admin portal
+
+- **Dashboard:** Revenue, recent orders, recent customers, stock on orders
+- **Orders:** Order drawer, payment verification, refunds, customer messages, replace an item
+- **Dispatch:** Mark shipped with partner and tracking; edit tracking later
+- **Products:** Edit, photos, CSV and ZIP bulk upload, alternate names, pre-launch
+- **Reviews:** Approve customer reviews, add offline reviews
+- **Reading lists & guides:** Write and publish lists and guides
+- **Customers:** Profiles, orders, addresses
+- **Reports:** Sales, stock with publishers, searches with no results
+- **Sellers:** Seller records and approval
+- **Admins:** Add and remove admins, assign roles
+- **Audit logging:** Firestore audit_logs collection
+
+## Stack
+
+Firebase Hosting and CDN, vanilla JS, Cloud Functions (Node 24, asia-south1), Firebase Auth, Firestore, Firebase Storage, Razorpay, Telegram, Firebase Analytics, Jest.
 </script>
 </body>
 </html>
