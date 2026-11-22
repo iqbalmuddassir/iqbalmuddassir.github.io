@@ -11,7 +11,7 @@ Static portfolio and documentation site by [Muddassir Iqbal](https://github.com/
 | Project | Description |
 |---------|-------------|
 | [Digital Marketing AI](https://iqbalmuddassir.github.io/digital-marketing-ai/) | 3-month freelancer roadmap for AI-assisted digital marketing |
-| [Quran Kit](https://iqbalmuddassir.github.io/quran-kit-app/) | App documentation: recitations, translations, AI Halal checking, prayer tools (live on Google Play and the App Store) |
+| [Quran Kit](https://iqbalmuddassir.github.io/quran-kit-app/) | App documentation: recitations, translations, prayer times and Halal E-codes (live on Google Play and the App Store) |
 | [Local Lead Gen Agency](https://iqbalmuddassir.github.io/local-lead-gen-agency/) | 14-module self-study course for building a local lead gen agency in India |
 | [Margin](https://iqbalmuddassir.github.io/margin/) | On-device photo culling for iPhone and iPad, live on the App Store |
 
@@ -22,7 +22,7 @@ These pages are deployed but hidden from the default hub.
 | Project | Description |
 |---------|-------------|
 | [Minimal Family House](https://iqbalmuddassir.github.io/minimal-family-house/) | Trapezoid-plot concept plans — garden, patio, parking, rooftop BBQ, two-storey family home |
-| [Amanah India](https://iqbalmuddassir.github.io/amanah-india/) | Internal summary for an Islamic e-commerce marketplace |
+| [Amanah India](https://iqbalmuddassir.github.io/amanah-india/) | Internal summary for the Amanah online bookstore (v0.15) |
 | [Engineering Leadership Portfolio](https://iqbalmuddassir.github.io/grab-sem-portfolio/) | Career portfolio: mobile engineering and consumer maps leadership at Grab |
 
 ## Repository structure

@@ -28,10 +28,10 @@ All deliverables live under `docs/`:
 
 - `docs/index.html` — Portfolio landing page (hub linking to all projects)
 - `docs/digital-marketing-ai/index.html` — 3-month freelancer roadmap for AI-assisted digital marketing
-- `docs/quran-kit-app/index.html` — Quran Kit app documentation (recitations, translations, AI Halal checking, prayer tools)
+- `docs/quran-kit-app/index.html` — Quran Kit app documentation (recitations, translations, prayer times and Halal E-codes on both apps; Qibla and AI checking are Android-only)
 - `docs/quran-kit-app/terms_and_conditions.html` — Legal terms for Quran Kit
 - `docs/quran-kit-app/android/index.html` — Android / Google Play marketing page
-- `docs/quran-kit-app/ios/index.html` — iOS App Store marketing page (app is live); `ios/islamic-swiftui-redesign.html` redesign gallery
+- `docs/quran-kit-app/ios/index.html` — iOS App Store marketing page (app is live); screenshots in `ios/assets/screens/` are cropped from the App Store listing; `ios/islamic-swiftui-redesign.html` redesign gallery (keeps the July snapshots in `ios/assets/redesign/`)
 - `docs/quran-education-app/` — Client-side redirects to the matching `quran-kit-app/` pages
 - `docs/local-lead-gen-agency/index.html` — 14-module self-study course: building a local lead gen agency in India (GBP, Meta Ads, automation, sales scripts)
 - `docs/spacebar/index.html` — SpaceBar macOS menu bar disk cleaner product page (hi-res panel/layout/browser/settings screenshots)
@@ -40,8 +40,8 @@ All deliverables live under `docs/`:
 - `docs/margin/proposal.html` — Full Margin product proposal: clutter categories, scoring model, CSS device mockups of ten screens, pipeline, risks, roadmap
 - `docs/margin/design-principles.html` — Twelve design principles from designing Margin; cross-linked with the proposal
 - `docs/margin/privacy-policy.html` — Margin's App Store privacy policy: on-device only, no network access, no data collection, reversible deletions
-- `docs/linklab/index.html` — LinkLab product page: deep link launcher for iPhone/iPad — open/test any URL or custom scheme, file without launching, generate & share QR codes, offline-only
-- `docs/linklab/privacy-policy.html` — LinkLab's App Store privacy policy: no network access, clipboard read only on Paste, Photos access is add-only
+- `docs/linklab/index.html` — LinkLab product page (1.3): link organiser for iPhone/iPad with colored labels, pins, link details, QR codes and optional iCloud sync; screenshots cropped from the App Store listing
+- `docs/linklab/privacy-policy.html` — LinkLab's App Store privacy policy: no server or data collection, optional iCloud sync to the user's private CloudKit database, camera only for QR scanning, add-only Photos access
 
 **Internal** (deployed, but hub cards use `card-private` and only show when the hub is opened with `?mode=private`)
 
