@@ -4,11 +4,11 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>LinkLab — Privacy Policy</title>
-  <meta name="description" content="LinkLab's privacy policy: what it accesses, what it never collects, and why nothing you type or save ever leaves your device." />
+  <meta name="description" content="LinkLab's privacy policy: what it accesses, what it never collects, and how optional iCloud sync keeps your links in your own iCloud account." />
   <meta name="theme-color" content="#eef6f7" />
 
   <meta property="og:title" content="LinkLab — Privacy Policy" />
-  <meta property="og:description" content="LinkLab has no network access. This page explains exactly what it reads on your device and what it never collects." />
+  <meta property="og:description" content="LinkLab has no server and collects no data. This page explains what it reads on your device and how optional iCloud sync works." />
   <meta property="og:type" content="website" />
 
   <link rel="icon" href="assets/favicon-v2.ico" sizes="any" />
@@ -297,15 +297,15 @@
     <header class="doc-head">
       <span class="doc-label">Legal</span>
       <h1>Privacy Policy</h1>
-      <p class="effective-date">Effective September 5, 2026</p>
+      <p class="effective-date">Effective November 22, 2026</p>
       <p class="lede">
-        LinkLab saves, organises, opens and shares links, and turns them into QR codes.
-        Everything it does — saving a link, opening a URL, generating a code — happens on the
-        device you're using. This page explains exactly what that means.
+        LinkLab saves, organises, opens and shares links, and turns them into QR codes. All of
+        that happens on the device you're using. If you turn on iCloud sync, your links are also
+        kept in your own private iCloud database. This page explains exactly what that means.
       </p>
       <div class="stack">
-        <span class="good">0 network requests</span>
         <span class="good">No data collected</span>
+        <span class="good">No LinkLab server</span>
         <span class="good">No third parties</span>
       </div>
     </header>
@@ -313,60 +313,78 @@
     <section id="access">
       <div class="section-head">
         <h2>What LinkLab accesses</h2>
-        <p>With your permission, and only for the feature you're actively using.</p>
+        <p>With your permission, and only for the feature you're using.</p>
       </div>
       <ul class="targets">
-        <li><strong>Clipboard —</strong> read only when you tap the Paste button, to fill the link field. LinkLab never reads your clipboard automatically or in the background.</li>
-        <li><strong>Photos library (add-only) —</strong> requested only when you tap "Save Image" on a generated QR code. LinkLab can add a new image; it cannot read, list, or modify anything already in your library.</li>
+        <li><strong>Clipboard.</strong> When you open LinkLab, iOS tells it whether the clipboard holds something that looks like a web link, without revealing what it is. If it does, LinkLab offers to save it. The clipboard itself is read only when you tap Save on that banner or tap the Paste button. LinkLab never reads your clipboard in the background.</li>
+        <li><strong>Camera.</strong> Requested only when you tap the scan button to read a QR code. The camera feed is used to find the code and its link. Nothing is recorded, saved or sent anywhere.</li>
+        <li><strong>Photos library (add-only).</strong> Requested only when you tap "Save Image" on a generated QR code. LinkLab can add a new image. It cannot read, list or change anything already in your library.</li>
       </ul>
       <p class="note">
-        LinkLab does not read message content, browsing history, contacts, or anything beyond
-        the link you type or paste and the single permission above.
+        LinkLab does not read message content, browsing history, contacts, or anything beyond the
+        links you save and the permissions above.
       </p>
     </section>
 
     <section id="never">
       <div class="section-head">
         <h2>What LinkLab never does</h2>
-        <p>No exceptions, because there's no code path that could do any of this.</p>
+        <p>There's no code in the app that could do any of this.</p>
       </div>
       <ul class="targets">
-        <li><strong>No internet connection —</strong> LinkLab has no network code at all. There is nothing to send your links to.</li>
-        <li><strong>No analytics or crash reporting —</strong> no third-party SDKs of any kind.</li>
-        <li><strong>No account or login —</strong> nothing to sign in to, nothing stored about you server-side.</li>
-        <li><strong>No sharing —</strong> your saved links never leave the device unless you explicitly tap Share.</li>
+        <li><strong>No LinkLab server.</strong> The app never sends your links to the developer or to anyone else. The only network traffic is iCloud sync, and only if you turn it on.</li>
+        <li><strong>No analytics or crash reporting.</strong> There are no third-party SDKs of any kind.</li>
+        <li><strong>No LinkLab account.</strong> There's nothing to sign up for, and nothing about you is stored on a server the developer controls.</li>
+        <li><strong>No sharing.</strong> Your saved links go to another person or app only when you tap Share or Copy.</li>
       </ul>
+    </section>
+
+    <section id="icloud">
+      <div class="section-head">
+        <h2>iCloud sync</h2>
+        <p>Off until you turn it on.</p>
+      </div>
+      <p style="max-width: 62ch; color: var(--muted);">
+        With iCloud sync on, your saved links and their titles, labels, label colors and pins are
+        copied to the private CloudKit database of the Apple Account already signed in on your
+        device, so they appear on your other devices signed in to the same account. Apple stores
+        and transfers this data under its own privacy policy. The developer can't see or read it.
+      </p>
+      <p style="max-width: 62ch; color: var(--muted);">
+        If you sign in to a different Apple Account, LinkLab turns sync off instead of carrying one
+        person's links into another account. When you turn sync off, LinkLab asks whether to delete
+        the iCloud copy or keep it. The links on your device are kept either way.
+      </p>
     </section>
 
     <section id="launching">
       <div class="section-head">
         <h2>Launching a link</h2>
-        <p>LinkLab hands links off — it doesn't render them itself.</p>
+        <p>LinkLab hands links off. It doesn't display web pages itself.</p>
       </div>
       <p style="max-width: 62ch; color: var(--muted);">
-        When you launch a link, LinkLab uses the system's own URL-opening APIs to pass it to
-        whatever app on your device can handle it — Safari, Mail, Phone, or a third-party app
-        for a custom scheme. LinkLab has no built-in web browser and does not render any page
-        content itself.
+        When you open a link, LinkLab uses the system's own URL-opening APIs to pass it to
+        whichever app on your device can handle it, such as Safari, Mail, Phone, or a third-party
+        app for a custom scheme. LinkLab has no built-in web browser.
       </p>
     </section>
 
     <section id="local">
       <div class="section-head">
-        <h2>Local storage</h2>
-        <p>Your saved links stay on your device, never anywhere else.</p>
+        <h2>Storage on your device</h2>
+        <p>Where your links live.</p>
       </div>
       <p style="max-width: 62ch; color: var(--muted);">
-        Links you save or open — along with any label, category, and generated QR code image —
-        are stored locally using Apple's SwiftData framework. This is removed automatically if
-        you delete the app.
+        Links you save, along with their titles, labels, pins, activity counts and generated QR
+        code images, are stored on your device using Apple's SwiftData framework. Deleting the app
+        removes them from the device. If iCloud sync is on, the iCloud copy stays in your iCloud
+        account until you delete it.
       </p>
       <p style="max-width: 62ch; color: var(--muted);">
         LinkLab's share extension, which lets you save a link from another app's share sheet,
-        writes to that same local store. The app and the extension reach it through an iOS app
-        group — a shared container on your own device, not a server. A link shared into LinkLab
-        is read, saved, and nothing else; the extension makes no network requests and requests
-        no permissions.
+        writes to the same store through an iOS app group, a shared container on your own device.
+        A link shared into LinkLab is read and saved, nothing else. The extension makes no network
+        requests and asks for no permissions.
       </p>
     </section>
 
@@ -376,8 +394,7 @@
         <p>If this policy changes, the effective date above changes with it.</p>
       </div>
       <p style="max-width: 62ch; color: var(--muted);">
-        Given LinkLab has no network access, any future update would still describe an app
-        that works entirely on-device — that design choice isn't expected to change.
+        This version adds iCloud sync, QR code scanning with the camera, and the copied-link banner.
       </p>
     </section>
 
