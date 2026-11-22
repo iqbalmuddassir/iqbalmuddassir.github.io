@@ -746,10 +746,10 @@
       <div class="section-head">
         <div>
           <h2>Look before you delete</h2>
-          <p>Screenshots, recordings, and downloaded installers are review lists, not one-shot deletes. Sort, filter, tick, keep the rest.</p>
+          <p>Screenshots, recordings, downloaded installers and project build folders open as review lists, so you delete item by item. Sort, filter, tick and keep the rest.</p>
         </div>
       </div>
-      <div class="gallery pair">
+      <div class="gallery triple">
         <figure>
           <img src="assets/spacebar-media-browser.png" width="420" height="560" alt="SpaceBar screenshots and recordings browser" loading="lazy" />
           <figcaption>Screenshot graveyard<span>Thumbnails, ages, “Older than 30d” filter</span></figcaption>
@@ -757,6 +757,10 @@
         <figure>
           <img src="assets/spacebar-installer-browser.png" width="420" height="560" alt="SpaceBar installer packages browser" loading="lazy" />
           <figcaption>Installer packages<span>.dmg, .pkg, .iso still sitting in Downloads</span></figcaption>
+        </figure>
+        <figure>
+          <img src="assets/spacebar-build-files-browser.png" width="420" height="560" alt="SpaceBar project build files browser listing node_modules, target, Pods and .venv folders" loading="lazy" />
+          <figcaption>Project build files<span>node_modules, target, Pods, .venv in your projects</span></figcaption>
         </figure>
       </div>
     </section>
@@ -778,8 +782,8 @@
           <figcaption>Limits<span>“Orange below 102 GB, red below 51.2 GB”</span></figcaption>
         </figure>
         <figure>
-          <img src="assets/spacebar-settings-scanning.png" width="840" height="779" alt="SpaceBar scanning settings with stale duration and per-target toggles" loading="lazy" />
-          <figcaption>Scanning<span>Stale age, which targets to scan, rescan on open</span></figcaption>
+          <img src="assets/spacebar-settings-scanning.png" width="420" height="560" alt="SpaceBar scanning settings with per-target toggles grouped by category" loading="lazy" />
+          <figcaption>Scanning<span>Targets grouped by category, each with its own toggle</span></figcaption>
         </figure>
       </div>
       <p class="note">
@@ -811,6 +815,14 @@
           <p>Review Desktop, Pictures, Movies, and Downloads captures. Sort, filter by age, keep what still matters.</p>
         </article>
         <article class="feature">
+          <h3>Old project builds, found for you</h3>
+          <p>SpaceBar walks your projects for node_modules, target, Pods and .venv folders, and only lists one when the project file that owns it is right beside it.</p>
+        </article>
+        <article class="feature">
+          <h3>AI tool caches</h3>
+          <p>Claude, Cursor, Codex, Windsurf, Continue, Ollama and VS Code leave caches, logs and file backups behind. SpaceBar finds them in their own AI Tools group.</p>
+        </article>
+        <article class="feature">
           <h3>Empty Trash for real</h3>
           <p>Deleted ≠ free. Empty Trash from SpaceBar — never pre-selected, since it is the one irreversible target.</p>
         </article>
@@ -829,18 +841,22 @@
       <div class="section-head">
         <div>
           <h2>Where the gigabytes hide</h2>
-          <p>If a tool isn’t on your machine, SpaceBar skips it. Everything else is fair game for reclaim.</p>
+          <p>About sixty targets in eleven groups, the same groups the panel uses. If a tool isn’t on your machine, SpaceBar skips it.</p>
         </div>
       </div>
       <ul class="targets">
         <li><strong>General</strong><span>User temp files, app caches</span></li>
-        <li><strong>Xcode</strong><span>DerivedData, Archives, DeviceSupport, unavailable sims</span></li>
-        <li><strong>Android / Java</strong><span>AVDs, Gradle caches</span></li>
-        <li><strong>Packages</strong><span>CocoaPods, SwiftPM, npm, pnpm</span></li>
-        <li><strong>Tools</strong><span>Homebrew, uv, pip, Docker build cache</span></li>
-        <li><strong>Trash</strong><span>Emptied via Finder — never pre-selected</span></li>
-        <li><strong>Media</strong><span>Screenshots and screen recordings (review first)</span></li>
-        <li><strong>Installers</strong><span>Downloaded .dmg, .pkg, .iso (review first)</span></li>
+        <li><strong>Xcode &amp; Simulator</strong><span>DerivedData, Archives, DeviceSupport, unavailable sims and unused runtimes, SwiftUI preview devices, documentation and coding assistant caches</span></li>
+        <li><strong>Android</strong><span>AVDs, emulator cache, Gradle caches, Android Studio logs and heap dumps</span></li>
+        <li><strong>Python</strong><span>uv, pip, Poetry, Conda</span></li>
+        <li><strong>JavaScript</strong><span>npm, pnpm, Yarn, Bun, node-gyp</span></li>
+        <li><strong>Build tools</strong><span>Go, Cargo, rustup, Bazel, Bazelisk, Nix, Composer, CocoaPods, SwiftPM</span></li>
+        <li><strong>Developer tools</strong><span>Homebrew, Docker build cache, Docker images, containers and volumes</span></li>
+        <li><strong>AI tools</strong><span>Claude, Cursor, Codex, Windsurf, Continue, Ollama, VS Code</span></li>
+        <li><strong>System</strong><span>Diagnostic and crash reports, Time Machine local snapshots</span></li>
+        <li><strong>Mobile devices</strong><span>iOS device backups</span></li>
+        <li><strong>Trash</strong><span>Emptied via Finder, never pre-selected</span></li>
+        <li><strong>Review lists</strong><span>Screenshots and recordings, installers, project build folders</span></li>
       </ul>
     </section>
 
