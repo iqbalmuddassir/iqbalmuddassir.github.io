@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>SpaceBar — Win back your disk from AI-era developer junk</title>
+  <title>SpaceBar: win back your disk from AI-era developer junk</title>
   <meta name="description" content="AI coding fills your Mac with caches, builds, and junk overnight. SpaceBar shows free space in the menu bar and helps you reclaim gigabytes in seconds." />
   <meta name="theme-color" content="#e5e9e6" />
 
-  <meta property="og:title" content="SpaceBar — Win back your disk from AI-era developer junk" />
-  <meta property="og:description" content="Your Mac is choking on DerivedData, Docker, npm, and screenshots. SpaceBar puts free space in the menu bar — clean it before Storage warnings hit." />
+  <meta property="og:title" content="SpaceBar: win back your disk from AI-era developer junk" />
+  <meta property="og:description" content="Your Mac is choking on DerivedData, Docker, npm, and screenshots. SpaceBar puts free space in the menu bar and tells you what happens to each item before you clean." />
   <meta property="og:type" content="website" />
   <meta property="og:image" content="assets/spacebar-panel-good.png" />
 
@@ -255,7 +255,7 @@
       display: block;
       width: min(100%, 420px);
       height: auto;
-      aspect-ratio: 3 / 4;
+      aspect-ratio: 468 / 668;
       margin-left: auto;
       border-radius: 14px;
       box-shadow: var(--shot-shadow);
@@ -332,7 +332,7 @@
       display: block;
       width: 100%;
       height: auto;
-      aspect-ratio: 3 / 4;
+      aspect-ratio: 468 / 668;
       object-fit: contain;
       border-radius: 12px;
       box-shadow: var(--shot-shadow);
@@ -613,7 +613,7 @@
   <main class="page">
     <div class="top">
       <a class="hub-link" href="../index.html">← Bridge to Purpose</a>
-      <span class="platform">macOS 14+</span>
+      <span class="platform">macOS 26+</span>
     </div>
 
     <header class="hero">
@@ -624,9 +624,9 @@
         </div>
         <h1>Your Mac is drowning in AI-era junk. Take the gigabytes back.</h1>
         <p class="hero-copy">
-          Agents, copilots, and nonstop builds leave DerivedData, Docker layers, package caches, and
-          screenshot piles everywhere. SpaceBar sits in your menu bar, shows how bad it is, and lets
-          you wipe regenerable junk in one click — before “Storage Almost Full” ruins your flow.
+          Agents, copilots and nonstop builds leave DerivedData, Docker layers, package caches and
+          screenshot piles everywhere. SpaceBar sits in your menu bar, shows how much you can get back,
+          and tells you what happens to each item before anything is removed.
         </p>
         <div class="cta-row">
           <a class="btn btn-primary" href="https://github.com/iqbalmuddassir/spaceBar" target="_blank" rel="noopener noreferrer">
@@ -653,9 +653,9 @@
         <img
           class="hero-shot"
           src="assets/spacebar-panel-good.png"
-          width="420"
-          height="560"
-          alt="SpaceBar panel showing free space and gigabytes ready to reclaim from developer caches"
+          width="468"
+          height="668"
+          alt="SpaceBar panel showing free space, a clean button and items grouped by what happens to them"
         />
       </div>
     </header>
@@ -663,59 +663,61 @@
     <section id="gallery">
       <div class="section-head">
         <div>
-          <h2>Watch the pressure drop</h2>
-          <p>Green when you’re fine. Orange when AI week is catching up. Red when it’s time to clean — now.</p>
+          <h2>One panel, built on Liquid Glass</h2>
+          <p>Free space, what you can get back and one clean button. The rest of the panel is the list.</p>
         </div>
       </div>
       <div class="gallery triple">
         <figure>
-          <img src="assets/spacebar-panel-good.png" width="420" height="560" alt="SpaceBar panel with plenty of free space" loading="lazy" />
+          <img src="assets/spacebar-panel-good.png" width="468" height="668" alt="SpaceBar panel with plenty of free space" loading="lazy" />
           <figcaption>Breathing room<span>Green · 62% free</span></figcaption>
         </figure>
         <figure>
-          <img src="assets/spacebar-panel-low.png" width="420" height="560" alt="SpaceBar panel when free space is low" loading="lazy" />
+          <img src="assets/spacebar-panel-low.png" width="468" height="668" alt="SpaceBar panel when free space is running low" loading="lazy" />
           <figcaption>Getting tight<span>Orange · 15% free</span></figcaption>
         </figure>
         <figure>
-          <img src="assets/spacebar-panel-critical.png" width="420" height="560" alt="SpaceBar panel when free space is critical" loading="lazy" />
+          <img src="assets/spacebar-panel-critical.png" width="468" height="668" alt="SpaceBar panel when free space is critically low" loading="lazy" />
           <figcaption>Act now<span>Red · 5% free</span></figcaption>
         </figure>
       </div>
       <p class="note">
-        The headline is what you can recover, not what is left. Free space is already in the menu bar
-        all day — repeating it as the panel’s biggest number spends the largest type on something you
-        just read on the way in.
+        The bar under the free space shows what each kind of cleaning would give back: green for caches
+        that rebuild themselves, blue for your own files. The clean button carries the total you have
+        ticked, and the line under it says what was left off and why.
       </p>
     </section>
 
-    <section id="layouts">
+    <section id="tiers">
       <div class="section-head">
         <div>
-          <h2>Three headers, one list</h2>
-          <p>Pick how much of the panel the overview gets. The list, the ticks and the one-press cleanup underneath are identical in all three.</p>
+          <h2>Know what happens before you clean</h2>
+          <p>Every item sits in one of three groups, and the group decides what cleaning does to it.</p>
         </div>
       </div>
-      <div class="gallery triple">
+      <ul class="verbs">
+        <li><code>Rebuilds itself</code><span>Caches and build output. Deleted, and your tools make them again.</span></li>
+        <li><code>Goes to Trash</code><span>Things you might want back. Moved to the Trash, so you can put them back.</span></li>
+        <li><code>Permanent</code><span>Empty Trash, Docker volumes and the like. Never ticked for you, and you have to confirm.</span></li>
+      </ul>
+      <div class="gallery triple" style="margin-top: 1.75rem">
         <figure>
-          <img src="assets/spacebar-panel-ledger.png" width="420" height="560" alt="SpaceBar Ledger layout with a thin capacity bar above the list" loading="lazy" />
-          <figcaption>Ledger<span>A single thin bar — most rows on screen</span></figcaption>
+          <img src="assets/spacebar-confirm.png" width="468" height="668" alt="SpaceBar confirmation listing what is deleted, what goes to the Trash and what is gone for good" loading="lazy" />
+          <figcaption>Confirm<span>Grouped by what happens to each item</span></figcaption>
         </figure>
         <figure>
-          <img src="assets/spacebar-panel-good.png" width="420" height="560" alt="SpaceBar Gauge layout with a capacity meter and recoverable space as the headline" loading="lazy" />
-          <figcaption>Gauge · default<span>Capacity meter, recoverable up top</span></figcaption>
+          <img src="assets/spacebar-outcome.png" width="468" height="668" alt="SpaceBar result screen showing space freed and a Put back button for items in the Trash" loading="lazy" />
+          <figcaption>Result<span>What was freed, with Put back for the Trash</span></figcaption>
         </figure>
         <figure>
-          <img src="assets/spacebar-panel-map.png" width="420" height="560" alt="SpaceBar Map layout showing a treemap where area is bytes" loading="lazy" />
-          <figcaption>Map<span>Area is bytes, color is recency</span></figcaption>
+          <img src="assets/spacebar-history.png" width="468" height="668" alt="SpaceBar history listing past cleans with Put back buttons" loading="lazy" />
+          <figcaption>History<span>Every clean, kept on this Mac</span></figcaption>
         </figure>
       </div>
       <p class="note">
-        Look below the header in all three: the same rows, the same ticks, the same
-        <em>Clean selected · 17.6 GB</em>. The header is the whole difference — roughly 40pt of panel
-        for Ledger, 90pt for Gauge, 150pt for Map. <strong>Gauge is the default</strong>, and Map needs
-        at least three items to be worth drawing: below that it falls back to Gauge and says why,
-        instead of silently ignoring your choice. Small targets fold into one “Everything else” tile
-        rather than becoming unreadable slivers.
+        Anything permanent needs its own tick: <em>“I understand this cannot be undone.”</em> Until you
+        tick it, the button cleans everything else and says what it skips. If a tool such as Xcode is
+        open, SpaceBar asks you to quit it first so nothing is deleted while in use.
       </p>
     </section>
 
@@ -723,22 +725,20 @@
       <div class="section-head">
         <div>
           <h2>Age is the second number</h2>
-          <p>Size tells you what is worth cleaning. Age tells you what is safe to clean — and each kind of junk says it in its own words.</p>
+          <p>Size tells you what is worth cleaning. Age tells you what is safe to clean, and each kind of junk says it in its own words.</p>
         </div>
       </div>
       <ul class="verbs">
         <li><code>Last used</code><span>Caches you have not touched</span></li>
-        <li><code>Built</code><span>DerivedData, Gradle — cleaning forces a rebuild</span></li>
-        <li><code>Downloaded</code><span>Package caches, installers — will re-download</span></li>
-        <li><code>Emptied</code><span>Trash, since you last emptied it</span></li>
-        <li><code>Captured</code><span>Screenshots — you may still need these</span></li>
+        <li><code>Built</code><span>DerivedData, Gradle. Cleaning forces a rebuild</span></li>
+        <li><code>Downloaded</code><span>Package caches. They will re-download</span></li>
+        <li><code>Newest item trashed</code><span>The Trash, by its most recent item</span></li>
+        <li><code>Captured</code><span>Screenshots you may still need</span></li>
         <li><code>Booted</code><span>Simulators you last ran months ago</span></li>
       </ul>
       <p class="note">
-        Old is the safe thing here, so the usual heat map is inverted: cold and forgotten is green,
-        freshly touched is amber. Anything older than your stale setting arrives pre-ticked, anything
-        newer arrives untouched — and the footer says so: <em>“1 item left unticked because it was
-        touched recently.”</em>
+        Anything older than your limit arrives ticked. Anything newer arrives unticked, and the panel
+        says so: <em>“npm cache is left off. Downloaded 4 hours ago.”</em>
       </p>
     </section>
 
@@ -746,21 +746,21 @@
       <div class="section-head">
         <div>
           <h2>Look before you delete</h2>
-          <p>Screenshots, recordings, downloaded installers and project build folders open as review lists, so you delete item by item. Sort, filter, tick and keep the rest.</p>
+          <p>Screenshots, recordings, installers and project build folders open as review lists. Sort, tick what you want gone, and it moves to the Trash.</p>
         </div>
       </div>
       <div class="gallery triple">
         <figure>
-          <img src="assets/spacebar-media-browser.png" width="420" height="560" alt="SpaceBar screenshots and recordings browser" loading="lazy" />
-          <figcaption>Screenshot graveyard<span>Thumbnails, ages, “Older than 30d” filter</span></figcaption>
+          <img src="assets/spacebar-review-media.png" width="468" height="668" alt="SpaceBar review list of screenshots and recordings" loading="lazy" />
+          <figcaption>Screenshots and recordings<span>Filter by kind, tick everything older than 30 days</span></figcaption>
         </figure>
         <figure>
-          <img src="assets/spacebar-installer-browser.png" width="420" height="560" alt="SpaceBar installer packages browser" loading="lazy" />
-          <figcaption>Installer packages<span>.dmg, .pkg, .iso still sitting in Downloads</span></figcaption>
+          <img src="assets/spacebar-review-installers.png" width="468" height="668" alt="SpaceBar review list of installer packages in Downloads" loading="lazy" />
+          <figcaption>Installers<span>.dmg, .pkg and .iso still sitting in Downloads</span></figcaption>
         </figure>
         <figure>
-          <img src="assets/spacebar-build-files-browser.png" width="420" height="560" alt="SpaceBar project build files browser listing node_modules, target, Pods and .venv folders" loading="lazy" />
-          <figcaption>Project build files<span>node_modules, target, Pods, .venv in your projects</span></figcaption>
+          <img src="assets/spacebar-review-build-files.png" width="468" height="668" alt="SpaceBar review list of project build folders such as node_modules, target, Pods and .venv" loading="lazy" />
+          <figcaption>Project build folders<span>Each one says how to bring it back</span></figcaption>
         </figure>
       </div>
     </section>
@@ -768,51 +768,45 @@
     <section id="settings">
       <div class="section-head">
         <div>
-          <h2>Settings that show their effect</h2>
-          <p>Every control restates itself in your units, against your actual disk — a measurement tool’s settings should measure something too.</p>
+          <h2>Settings that explain themselves</h2>
+          <p>Three short tabs. Each control says what it changes.</p>
         </div>
       </div>
-      <div class="shots-wide">
+      <div class="gallery triple">
         <figure>
-          <img src="assets/spacebar-settings-appearance.png" width="840" height="797" alt="SpaceBar appearance settings with layout picker, pill style, and row density" loading="lazy" />
-          <figcaption>Look<span>Layout, pill style, row density</span></figcaption>
+          <img src="assets/spacebar-settings-look.png" width="468" height="668" alt="SpaceBar Look settings with a live menu bar pill preview" loading="lazy" />
+          <figcaption>Look<span>Live pill preview, solid or tinted</span></figcaption>
         </figure>
         <figure>
-          <img src="assets/spacebar-settings-thresholds.png" width="840" height="463" alt="SpaceBar threshold settings showing warning and critical levels in GB" loading="lazy" />
-          <figcaption>Limits<span>“Orange below 102 GB, red below 51.2 GB”</span></figcaption>
+          <img src="assets/spacebar-settings-limits.png" width="468" height="668" alt="SpaceBar Limits settings for running low, critical and the age that gets ticked" loading="lazy" />
+          <figcaption>Limits<span>When the pill turns orange or red, and what gets ticked</span></figcaption>
         </figure>
         <figure>
-          <img src="assets/spacebar-settings-scanning.png" width="420" height="560" alt="SpaceBar scanning settings with per-target toggles grouped by category" loading="lazy" />
-          <figcaption>Scanning<span>Targets grouped by category, each with its own toggle</span></figcaption>
+          <img src="assets/spacebar-settings-scanning.png" width="468" height="668" alt="SpaceBar Scanning settings with a toggle for every location" loading="lazy" />
+          <figcaption>Scanning<span>A toggle for every location, grouped by tool</span></figcaption>
         </figure>
       </div>
-      <p class="note">
-        “Stale” is one number driving three things: when an age turns amber, what the review filter chip
-        says, and what arrives pre-selected. Defaults are 20% orange, 10% red, 30 days stale — and the
-        target list doubles as an explanation, greying out “Docker — not installed” so you know why the
-        scan found four things instead of twelve.
-      </p>
     </section>
 
     <section id="features">
       <div class="section-head">
         <div>
           <h2>Built for how we ship now</h2>
-          <p>More AI, more builds, more caches — SpaceBar turns that invisible pile into gigabytes you can get back today.</p>
+          <p>More AI, more builds, more caches. SpaceBar turns that invisible pile into gigabytes you can get back today.</p>
         </div>
       </div>
       <div class="features">
         <article class="feature">
           <h3>Always-on free-space radar</h3>
-          <p>A colored pill in the menu bar so you notice the crunch before Xcode, Docker, or the next agent run stalls.</p>
+          <p>A colored pill in the menu bar, so you notice the crunch before Xcode, Docker or the next agent run stalls.</p>
         </article>
         <article class="feature">
           <h3>Clean once, not five times</h3>
-          <p>Tick what you want across every kind of junk. The button carries the live total; one confirmation lists exactly what goes.</p>
+          <p>Tick what you want across every kind of junk. The button carries the live total, and one confirmation lists exactly what goes.</p>
         </article>
         <article class="feature">
-          <h3>Tame screenshot chaos</h3>
-          <p>Review Desktop, Pictures, Movies, and Downloads captures. Sort, filter by age, keep what still matters.</p>
+          <h3>Put it back</h3>
+          <p>Anything that went to the Trash can be put back from the result screen or from History, as long as it is still there.</p>
         </article>
         <article class="feature">
           <h3>Old project builds, found for you</h3>
@@ -820,19 +814,19 @@
         </article>
         <article class="feature">
           <h3>AI tool caches</h3>
-          <p>Claude, Cursor, Codex, Windsurf, Continue, Ollama and VS Code leave caches, logs and file backups behind. SpaceBar finds them in their own AI Tools group.</p>
+          <p>Claude, Cursor, Codex, Windsurf, Continue, Ollama and VS Code leave caches, logs and file backups behind. SpaceBar finds them in their own group.</p>
         </article>
         <article class="feature">
-          <h3>Empty Trash for real</h3>
-          <p>Deleted ≠ free. Empty Trash from SpaceBar — never pre-selected, since it is the one irreversible target.</p>
+          <h3>Checks before every delete</h3>
+          <p>SpaceBar only deletes inside known folders in your home folder, and checks each folder is still the one it scanned. A folder that changed is left alone.</p>
         </article>
         <article class="feature">
-          <h3>Safe by design</h3>
-          <p>Deletes stay on a path allowlist under your home folder. Archives, AVDs, and Trash ask harder before they go.</p>
+          <h3>Leaves your libraries alone</h3>
+          <p>Photos, Music and TV libraries are skipped by name, so macOS never asks whether SpaceBar may read your media.</p>
         </article>
         <article class="feature">
           <h3>Numbers you trust</h3>
-          <p>Decimal GB like System Settings → Storage. Same language as the warning you’re trying to escape.</p>
+          <p>Decimal GB, like System Settings › Storage. The same numbers as the warning you are trying to escape.</p>
         </article>
       </div>
     </section>
@@ -841,22 +835,21 @@
       <div class="section-head">
         <div>
           <h2>Where the gigabytes hide</h2>
-          <p>About sixty targets in eleven groups, the same groups the panel uses. If a tool isn’t on your machine, SpaceBar skips it.</p>
+          <p>About sixty locations in ten groups, plus your own files. If a tool is not on your Mac, SpaceBar skips it.</p>
         </div>
       </div>
       <ul class="targets">
-        <li><strong>General</strong><span>User temp files, app caches</span></li>
-        <li><strong>Xcode &amp; Simulator</strong><span>DerivedData, Archives, DeviceSupport, unavailable sims and unused runtimes, SwiftUI preview devices, documentation and coding assistant caches</span></li>
-        <li><strong>Android</strong><span>AVDs, emulator cache, Gradle caches, Android Studio logs and heap dumps</span></li>
+        <li><strong>General</strong><span>App caches, temporary files</span></li>
+        <li><strong>Xcode</strong><span>DerivedData, archives, device support, unavailable simulators and unused runtimes, SwiftUI preview devices, documentation and coding assistant caches</span></li>
+        <li><strong>Android</strong><span>Virtual devices, emulator cache, Gradle caches, Android Studio logs, captures and heap dumps</span></li>
         <li><strong>Python</strong><span>uv, pip, Poetry, Conda</span></li>
         <li><strong>JavaScript</strong><span>npm, pnpm, Yarn, Bun, node-gyp</span></li>
-        <li><strong>Build tools</strong><span>Go, Cargo, rustup, Bazel, Bazelisk, Nix, Composer, CocoaPods, SwiftPM</span></li>
-        <li><strong>Developer tools</strong><span>Homebrew, Docker build cache, Docker images, containers and volumes</span></li>
+        <li><strong>Build tools</strong><span>Go, Cargo, rustup, Bazel, Bazelisk, Nix, Composer, CocoaPods, Swift Package Manager</span></li>
+        <li><strong>Developer tools</strong><span>Homebrew, Docker build cache, images, stopped containers and volumes</span></li>
         <li><strong>AI tools</strong><span>Claude, Cursor, Codex, Windsurf, Continue, Ollama, VS Code</span></li>
-        <li><strong>System</strong><span>Diagnostic and crash reports, Time Machine local snapshots</span></li>
-        <li><strong>Mobile devices</strong><span>iOS device backups</span></li>
-        <li><strong>Trash</strong><span>Emptied via Finder, never pre-selected</span></li>
-        <li><strong>Review lists</strong><span>Screenshots and recordings, installers, project build folders</span></li>
+        <li><strong>System</strong><span>Diagnostic and crash reports, Time Machine local snapshots, Empty Trash</span></li>
+        <li><strong>Devices</strong><span>iPhone and iPad backups</span></li>
+        <li><strong>Your files</strong><span>Screenshots and recordings, installers, project build folders</span></li>
       </ul>
     </section>
 
@@ -877,17 +870,17 @@
       <div class="section-head">
         <div>
           <h2>Native. Fast. Open source.</h2>
-          <p>Swift + SwiftUI on macOS 14+ — no Electron bloat stealing the space you just freed.</p>
+          <p>Swift and SwiftUI with Liquid Glass on macOS 26. No Electron eating the space you just freed.</p>
         </div>
       </div>
       <div class="stack">
-        <span>Swift 5</span>
+        <span>Swift</span>
         <span>SwiftUI</span>
+        <span>Liquid Glass</span>
         <span>AppKit</span>
         <span>XcodeGen</span>
-        <span>swift-snapshot-testing</span>
         <span>SwiftFormat + SwiftLint</span>
-        <span>macOS 14+</span>
+        <span>macOS 26+</span>
         <span>MIT License</span>
       </div>
     </section>
