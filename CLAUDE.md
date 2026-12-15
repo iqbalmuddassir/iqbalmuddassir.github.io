@@ -31,7 +31,7 @@ All deliverables live under `docs/`:
 - `docs/quran-kit-app/index.html` — Quran Kit app documentation (recitations, translations, prayer times, Qibla and Halal E-codes on both apps; AI checking is Android-only)
 - `docs/quran-kit-app/terms_and_conditions.html` — Legal terms for Quran Kit
 - `docs/quran-kit-app/android/index.html` — Android / Google Play marketing page
-- `docs/quran-kit-app/ios/index.html` — iOS App Store marketing page (app is live); screenshots in `ios/assets/screens/` are cropped from the App Store listing, except `home-*`, `prayer-times-*`, `settings-*`, `notifications-*` and `qibla-*.png` (1.3, from iPhone captures scaled to the same 780×1701 with rounded corners and a drawn Dynamic Island); `ios/islamic-swiftui-redesign.html` redesign gallery (keeps the July snapshots in `ios/assets/redesign/`)
+- `docs/quran-kit-app/ios/index.html` — iOS App Store marketing page (app is live); screenshots in `ios/assets/screens/` are cropped from the App Store listing, except `home-*`, `prayer-times-*`, `settings-*`, `calculation-*`, `notifications-*` and `qibla-*.png` (1.3, from iPhone captures scaled to the same 780×1701 with rounded corners and a drawn Dynamic Island); `ios/islamic-swiftui-redesign.html` redesign gallery (keeps the July snapshots in `ios/assets/redesign/`)
 - `docs/quran-education-app/` — Client-side redirects to the matching `quran-kit-app/` pages
 - `docs/local-lead-gen-agency/index.html` — 14-module self-study course: building a local lead gen agency in India (GBP, Meta Ads, automation, sales scripts)
 - `docs/spacebar/index.html` — SpaceBar macOS menu bar disk cleaner product page (hi-res panel/layout/browser/settings screenshots)

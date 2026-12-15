@@ -579,9 +579,10 @@
         /* —— Gallery —— */
         .gallery {
             display: grid;
-            grid-template-columns: repeat(4, 1fr);
-            gap: 16px;
-            margin-bottom: 20px;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            max-width: 860px;
+            margin: 0 auto 20px;
         }
 
         @media (max-width: 900px) {
@@ -617,6 +618,7 @@
         .gallery figure:nth-child(6) { animation-delay: 0.30s; }
         .gallery figure:nth-child(7) { animation-delay: 0.36s; }
         .gallery figure:nth-child(8) { animation-delay: 0.42s; }
+        .gallery figure:nth-child(9) { animation-delay: 0.48s; }
 
         .gallery img {
             width: 100%;
@@ -865,7 +867,7 @@
     <section class="section" aria-labelledby="gallery-heading">
         <p class="section-label">Look &amp; feel</p>
         <h2 class="section-title" id="gallery-heading">Quiet mosque courtyard</h2>
-        <p class="section-lede">Sage and brass tones, soft surfaces and generous space, in light and dark. Home, Prayer, Settings, Notifications and Qiblah are from version 1.3 on an iPhone; the other screens are from the App Store listing.</p>
+        <p class="section-lede">Sage and brass tones, soft surfaces and generous space, in light and dark. Quran, Player and E-codes are from the App Store listing; the rest are from version 1.3 on an iPhone.</p>
 
         <div class="mode-toggle" role="group" aria-label="Screenshot appearance">
             <button type="button" id="modeLight" aria-pressed="true">Light</button>
@@ -886,10 +888,6 @@
                 <figcaption>Player</figcaption>
             </figure>
             <figure>
-                <img src="assets/screens/ecodes-light.png" alt="E-codes" data-light="assets/screens/ecodes-light.png" data-dark="assets/screens/ecodes-dark.png" />
-                <figcaption>E-codes</figcaption>
-            </figure>
-            <figure>
                 <img src="assets/screens/prayer-times-light.png" alt="Prayer times" data-light="assets/screens/prayer-times-light.png" data-dark="assets/screens/prayer-times-dark.png" />
                 <figcaption>Prayer</figcaption>
             </figure>
@@ -898,12 +896,20 @@
                 <figcaption>Settings</figcaption>
             </figure>
             <figure>
+                <img src="assets/screens/calculation-light.png" alt="Calculation settings" data-light="assets/screens/calculation-light.png" data-dark="assets/screens/calculation-dark.png" />
+                <figcaption>Calculation</figcaption>
+            </figure>
+            <figure>
                 <img src="assets/screens/notifications-light.png" alt="Prayer notifications" data-light="assets/screens/notifications-light.png" data-dark="assets/screens/notifications-dark.png" />
                 <figcaption>Notifications</figcaption>
             </figure>
             <figure>
                 <img src="assets/screens/qibla-light.png" alt="Qiblah compass" data-light="assets/screens/qibla-light.png" data-dark="assets/screens/qibla-dark.png" />
                 <figcaption>Qiblah</figcaption>
+            </figure>
+            <figure>
+                <img src="assets/screens/ecodes-light.png" alt="E-codes" data-light="assets/screens/ecodes-light.png" data-dark="assets/screens/ecodes-dark.png" />
+                <figcaption>E-codes</figcaption>
             </figure>
         </div>
     </section>
