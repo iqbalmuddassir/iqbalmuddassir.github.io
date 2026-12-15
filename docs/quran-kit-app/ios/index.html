@@ -579,10 +579,9 @@
         /* —— Gallery —— */
         .gallery {
             display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 20px;
-            max-width: 860px;
-            margin: 0 auto 20px;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 16px;
+            margin-bottom: 20px;
         }
 
         @media (max-width: 900px) {
@@ -619,6 +618,7 @@
         .gallery figure:nth-child(7) { animation-delay: 0.36s; }
         .gallery figure:nth-child(8) { animation-delay: 0.42s; }
         .gallery figure:nth-child(9) { animation-delay: 0.48s; }
+        .gallery figure:nth-child(10) { animation-delay: 0.54s; }
 
         .gallery img {
             width: 100%;
@@ -888,8 +888,20 @@
                 <figcaption>Player</figcaption>
             </figure>
             <figure>
+                <img src="assets/screens/qibla-light.png" alt="Qiblah compass" data-light="assets/screens/qibla-light.png" data-dark="assets/screens/qibla-dark.png" />
+                <figcaption>Qiblah</figcaption>
+            </figure>
+            <figure>
+                <img src="assets/screens/ecodes-light.png" alt="E-codes" data-light="assets/screens/ecodes-light.png" data-dark="assets/screens/ecodes-dark.png" />
+                <figcaption>E-codes</figcaption>
+            </figure>
+            <figure>
                 <img src="assets/screens/prayer-times-light.png" alt="Prayer times" data-light="assets/screens/prayer-times-light.png" data-dark="assets/screens/prayer-times-dark.png" />
                 <figcaption>Prayer</figcaption>
+            </figure>
+            <figure>
+                <img src="assets/screens/location-light.png" alt="Prayer location" data-light="assets/screens/location-light.png" data-dark="assets/screens/location-dark.png" />
+                <figcaption>Location</figcaption>
             </figure>
             <figure>
                 <img src="assets/screens/settings-light.png" alt="Prayer settings" data-light="assets/screens/settings-light.png" data-dark="assets/screens/settings-dark.png" />
@@ -902,14 +914,6 @@
             <figure>
                 <img src="assets/screens/notifications-light.png" alt="Prayer notifications" data-light="assets/screens/notifications-light.png" data-dark="assets/screens/notifications-dark.png" />
                 <figcaption>Notifications</figcaption>
-            </figure>
-            <figure>
-                <img src="assets/screens/qibla-light.png" alt="Qiblah compass" data-light="assets/screens/qibla-light.png" data-dark="assets/screens/qibla-dark.png" />
-                <figcaption>Qiblah</figcaption>
-            </figure>
-            <figure>
-                <img src="assets/screens/ecodes-light.png" alt="E-codes" data-light="assets/screens/ecodes-light.png" data-dark="assets/screens/ecodes-dark.png" />
-                <figcaption>E-codes</figcaption>
             </figure>
         </div>
     </section>
