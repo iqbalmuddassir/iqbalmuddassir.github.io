@@ -36,7 +36,7 @@ All deliverables live under `docs/`:
 - `docs/local-lead-gen-agency/index.html` — 14-module self-study course: building a local lead gen agency in India (GBP, Meta Ads, automation, sales scripts)
 - `docs/spacebar/index.html` — SpaceBar macOS menu bar disk cleaner product page (hi-res panel/layout/browser/settings screenshots)
 - `docs/spacebar/design-principles.html` — Design principles drawn from the SpaceBar panel redesign; linked from the SpaceBar page
-- `docs/margin/index.html` — Margin (formerly Keeper) product page, live on the App Store for iPhone/iPad (https://apps.apple.com/in/app/margin-reclaim-your-space/id6803565585); Mac to follow; real Mac/iOS screenshots under `assets/`
+- `docs/margin/index.html` — Margin (formerly Keeper) product page, live on the App Store for iPhone/iPad (https://apps.apple.com/in/app/margin-reclaim-your-space/id6803565585); Mac to follow. Describes 1.3.0, on the App Store since 11 December 2026 (one clear list, Shrink, Skip chips); `assets/screen-v13-*.jpg` are the 1.3 screenshots from the App Store listing (light and dark Home, Similar sets, Compare, Shrink), made from the release kit's `final/6.3in` PNGs; `margin-preview.mp4` is a 1.3 slideshow of the dark blurred screens (icon intro, Welcome, scan, Home, Similar sets, Compare, Shrink) with `screen-v13-preview-poster.jpg` as its poster
 - `docs/margin/proposal.html` — Full Margin product proposal: clutter categories, scoring model, CSS device mockups of ten screens, pipeline, risks, roadmap
 - `docs/margin/design-principles.html` — Twelve design principles from designing Margin; cross-linked with the proposal
 - `docs/margin/privacy-policy.html` — Margin's App Store privacy policy: on-device only, no network access, no data collection, reversible deletions
