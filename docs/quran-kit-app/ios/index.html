@@ -484,13 +484,6 @@
 
             .feature-item h3 { font-size: 1.35rem; }
 
-            .gallery {
-                margin: 0;
-                padding: 0 0 8px;
-                -webkit-overflow-scrolling: touch;
-                scroll-snap-type: x mandatory;
-                overscroll-behavior-x: contain;
-            }
 
             .v1-strip {
                 padding: 24px 18px;
@@ -586,21 +579,10 @@
 
         @media (max-width: 900px) {
             .gallery {
-                display: flex;
-                overflow-x: auto;
-                gap: 14px;
-                padding-bottom: 8px;
-                scrollbar-width: none;
-                -webkit-overflow-scrolling: touch;
-                scroll-snap-type: x mandatory;
-                overscroll-behavior-x: contain;
-            }
-            .gallery::-webkit-scrollbar { display: none; }
-            .gallery figure {
-                flex: 0 0 min(42vw, 168px);
-                width: min(42vw, 168px);
-                max-width: min(42vw, 168px);
-                scroll-snap-align: start;
+                grid-template-columns: repeat(2, 1fr);
+                gap: 20px 14px;
+                max-width: 560px;
+                margin: 0 auto 20px;
             }
         }
 
