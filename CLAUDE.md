@@ -43,6 +43,8 @@ All deliverables live under `docs/`:
 - `docs/linklab/index.html` — LinkLab product page (1.3): link organiser for iPhone/iPad with colored labels, pins, link details, QR codes and optional iCloud sync; screenshots cropped from the App Store listing
 - `docs/linklab/privacy-policy.html` — LinkLab's App Store privacy policy: no server or data collection, optional iCloud sync to the user's private CloudKit database, camera only for QR scanning, add-only Photos access
 
+Letter Safari (05 on the hub) is an external link to https://iqbalmuddassir.github.io/letter-safari/. The game lives in its own repo, `iqbalmuddassir/letter-safari`, so it has no folder under `docs/`.
+
 **Internal** (deployed, but hub cards use `card-private` and only show when the hub is opened with `?mode=private`)
 
 - `docs/minimal-family-house/index.html` — Trapezoid-plot family house concept plans
