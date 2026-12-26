@@ -45,6 +45,8 @@ All deliverables live under `docs/`:
 
 Letter Safari (05 on the hub) is an external link to https://iqbalmuddassir.github.io/letter-safari/. The game lives in its own repo, `iqbalmuddassir/letter-safari`, so it has no folder under `docs/`.
 
+Gulpy's Sky Swing (06 on the hub) is an external link to https://iqbalmuddassir.github.io/gulpy-sky-swing/. The game lives in its own repo, `iqbalmuddassir/gulpy-sky-swing`, so it has no folder under `docs/`.
+
 **Internal** (deployed, but hub cards use `card-private` and only show when the hub is opened with `?mode=private`)
 
 - `docs/minimal-family-house/index.html` — Trapezoid-plot family house concept plans

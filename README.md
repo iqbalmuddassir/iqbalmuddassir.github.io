@@ -15,6 +15,7 @@ Static portfolio and documentation site by [Muddassir Iqbal](https://github.com/
 | [Local Lead Gen Agency](https://iqbalmuddassir.github.io/local-lead-gen-agency/) | 14-module self-study course for building a local lead gen agency in India |
 | [Margin](https://iqbalmuddassir.github.io/margin/) | On-device photo culling for iPhone and iPad, live on the App Store |
 | [Letter Safari](https://iqbalmuddassir.github.io/letter-safari/) | Alphabet game for kindergarten kids with animal photos, cartoons, 3D models and sounds (in its own [repo](https://github.com/iqbalmuddassir/letter-safari)) |
+| [Gulpy's Sky Swing](https://iqbalmuddassir.github.io/gulpy-sky-swing/) | One-button star-swinging game for kids and grown-ups (in its own [repo](https://github.com/iqbalmuddassir/gulpy-sky-swing)) |
 
 ### Internal
 
